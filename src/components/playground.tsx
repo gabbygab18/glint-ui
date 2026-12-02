@@ -4,6 +4,7 @@ import { Suspense, useState } from "react";
 import { demos } from "@/registry/generated/demos";
 import { ErrorBoundary } from "./error-boundary";
 import { Fit } from "./fit";
+import { PreviewCover, PreviewSkeleton } from "./preview-skeleton";
 import { Checkbox } from "@/registry/items/checkbox/checkbox";
 import { Input } from "@/registry/items/input/input";
 import { Popover, PopoverContent, PopoverTrigger } from "@/registry/items/popover/popover";
@@ -27,7 +28,7 @@ export function Playground({ slug, props }: { slug: string; props: PropDef[] }) 
     <div className="overflow-hidden rounded-3xl border">
       {/* The stage is always dark: most effects are designed for dark surfaces. */}
       <div className="dark relative grid min-h-[28rem] place-items-center overflow-hidden bg-[oklch(0.13_0.004_110)] bg-[radial-gradient(#ffffff0d_1px,transparent_1px)] p-8 text-foreground [background-size:16px_16px]">
-        <Suspense fallback={<div className="size-6 animate-spin rounded-full border-2 border-border border-t-primary" aria-label="Loading preview" />}>
+        <Suspense fallback={<PreviewSkeleton />}>
           {/* Changing the key remounts the demo: replays entrance animations and resets canvases. */}
           <ErrorBoundary key={run}>
             <Fit>
@@ -35,7 +36,8 @@ export function Playground({ slug, props }: { slug: string; props: PropDef[] }) 
             </Fit>
           </ErrorBoundary>
         </Suspense>
-        <div className="absolute right-3 top-3 flex gap-2">
+        <PreviewCover />
+        <div className="absolute right-3 top-3 z-20 flex gap-2">
           <Button variant="outline" size="sm" onClick={() => setRun((r) => r + 1)} startIcon={<RotateCcw />} className="bg-card/80 backdrop-blur">
             Replay
           </Button>
