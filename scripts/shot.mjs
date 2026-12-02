@@ -92,6 +92,8 @@ if (process.env.CSS)
   await send("Page.addScriptToEvaluateOnNewDocument", {
     source: `document.addEventListener("DOMContentLoaded",()=>{});(function(){const s=document.createElement("style");s.textContent=${JSON.stringify(process.env.CSS)};(document.head||document.documentElement).appendChild(s)})()`,
   });
+// INIT_JS="<code>" runs before any page script (e.g. to stub fetch with sample data).
+if (process.env.INIT_JS) await send("Page.addScriptToEvaluateOnNewDocument", { source: process.env.INIT_JS });
 // NOJS=1 loads the page with JavaScript off, to see what the server HTML alone costs.
 if (process.env.NOJS) await send("Emulation.setScriptExecutionDisabled", { value: true });
 await send("Page.navigate", { url });

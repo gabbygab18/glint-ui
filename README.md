@@ -148,4 +148,8 @@ Each of these is marked with a `ponytail:` comment in the code.
 ## Credits
 
 The component ideas are inspired by [React Bits](https://reactbits.dev) and [ScrollX UI](https://scrollxui.dev). All implementations here are original.
+
+## License
+
+[MIT](LICENSE). Components marked with a credit (such as the ones ported from [Calamansi UI](https://github.com/fujiDevv/calamansi-ui)) keep their original license.
 # glint-ui

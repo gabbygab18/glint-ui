@@ -8,7 +8,7 @@ import { PromoCard, RightRail, Toc } from "@/components/right-rail";
 import { Tabs } from "@/components/tabs";
 import { bySlug, categoryLabel, exportName, registry } from "@/registry";
 import { readSource } from "@/lib/source";
-import { installCommand, REGISTRY_NAMESPACE, SITE_URL } from "@/lib/site";
+import { GITHUB_URL, installCommand, REGISTRY_NAMESPACE, SITE_URL } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -61,6 +61,14 @@ export default async function ComponentPage({ params }: PageProps<"/components/[
                   {entry.credit.label}
                 </a>
                 {entry.credit.license && ` (${entry.credit.license})`}
+              </p>
+            )}
+            {!entry.credit && (
+              <p className="mt-3 text-sm text-muted-foreground">
+                Free to use:{" "}
+                <a href={`${GITHUB_URL}/blob/main/LICENSE`} target="_blank" rel="noreferrer" className="text-foreground underline underline-offset-4">
+                  MIT License
+                </a>
               </p>
             )}
           </div>

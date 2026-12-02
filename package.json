@@ -2,6 +2,7 @@
   "name": "react-components-site",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "gen": "node scripts/gen-registry.mjs",
     "predev": "node scripts/gen-registry.mjs",

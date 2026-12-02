@@ -2,6 +2,7 @@ import Link from "next/link";
 import { GITHUB_URL, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 import { Logo } from "./icons";
 import { ThemeSwitch } from "./theme-switch";
+import { VisitorCounter } from "./visitor-counter";
 
 export function Footer() {
   return (
@@ -15,9 +16,15 @@ export function Footer() {
           <div className="mt-4 w-fit">
             <ThemeSwitch />
           </div>
+          <div className="mt-5">
+            <VisitorCounter />
+          </div>
           <p className="mt-6 max-w-md text-xs text-muted-foreground">
-            Effect ideas inspired by React Bits, ScrollX UI and Calamansi UI. All code here is original, except
-            components marked with a credit, which keep their original license.
+            Effect ideas inspired by React Bits, ScrollX UI and Calamansi UI. All code here is original and{" "}
+            <a href={`${GITHUB_URL}/blob/main/LICENSE`} className="underline underline-offset-2 hover:text-foreground">
+              MIT licensed
+            </a>
+            , except components marked with a credit, which keep their original license.
           </p>
         </div>
         <div className="space-y-2 text-sm">

@@ -39,7 +39,8 @@ export default function IntroductionPage() {
           <p>
             Many effect ideas were inspired by React Bits and ScrollX UI. Their code is not redistributed here: every
             component in this registry is an original implementation, except those marked with a credit, such as the
-            Calamansi components, which are ported under their MIT license.
+            Calamansi components, which are ported under their MIT license. Everything else is released under the
+            MIT License: use it in personal and commercial projects, change it, and ship it.
           </p>
           <p>
             <Link href="/docs/installation" className="font-medium text-primary hover:underline">
