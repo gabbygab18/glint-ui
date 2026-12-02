@@ -92,6 +92,11 @@ if (process.env.CSS)
   await send("Page.addScriptToEvaluateOnNewDocument", {
     source: `document.addEventListener("DOMContentLoaded",()=>{});(function(){const s=document.createElement("style");s.textContent=${JSON.stringify(process.env.CSS)};(document.head||document.documentElement).appendChild(s)})()`,
   });
+// SLOW=1 simulates a slow 3G connection (e.g. to see loading skeletons).
+if (process.env.SLOW) {
+  await send("Network.enable");
+  await send("Network.emulateNetworkConditions", { offline: false, latency: 400, downloadThroughput: 50_000, uploadThroughput: 20_000 });
+}
 // INIT_JS="<code>" runs before any page script (e.g. to stub fetch with sample data).
 if (process.env.INIT_JS) await send("Page.addScriptToEvaluateOnNewDocument", { source: process.env.INIT_JS });
 // NOJS=1 loads the page with JavaScript off, to see what the server HTML alone costs.

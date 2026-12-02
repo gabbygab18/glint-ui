@@ -190,6 +190,26 @@
   backdrop-filter: blur(10px);
 }
 
+/* Thumbnail skeleton (components/thumb.tsx): a dark card with a light sweep while the image loads. */
+.thumb-skeleton {
+  background: linear-gradient(100deg, transparent 30%, rgb(217 255 107 / 0.13) 50%, transparent 70%) #0e110c;
+  background-size: 220% 100%;
+  animation: thumb-shimmer 1.3s ease-in-out infinite;
+}
+@keyframes thumb-shimmer {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thumb-skeleton {
+    animation: none;
+  }
+}
+
 /* Route changes (see components/page-swap.tsx): the old page fades and blurs out quickly,
    the new one rises in a beat later. Clicks pass through while it runs. */
 ::view-transition {

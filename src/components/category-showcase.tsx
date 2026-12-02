@@ -3,6 +3,7 @@
 import { ArrowRight } from "@/components/site-icons";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import { Thumb } from "./thumb";
 import { useState } from "react";
 
 export interface ShowcaseCategory {
@@ -73,8 +74,7 @@ export function CategoryShowcase({ categories }: { categories: ShowcaseCategory[
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           >
             {lead && (
-              // eslint-disable-next-line @next/next/no-img-element -- static thumbnail
-              <img src={`/thumbs/${lead.slug}.webp`} alt="" loading="lazy" decoding="async" className="size-full object-cover" />
+              <Thumb key={lead.slug} slug={lead.slug} sizes="(min-width: 768px) 600px, 100vw" />
             )}
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
             <div className="absolute inset-x-6 bottom-6 text-white">

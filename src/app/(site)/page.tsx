@@ -7,6 +7,7 @@ import { Logo } from "@/components/icons";
 import { InstallBuilder } from "@/components/install-builder";
 import { ArrowDot, ArrowRight, CheckCircle, Clock, Package, SlidersHorizontal, Star } from "@/components/site-icons";
 import { stackLogos } from "@/components/stack-logo";
+import { Thumb } from "@/components/thumb";
 import { CATEGORIES, bySlug, categoryLabel, inCategory, registry } from "@/registry";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/registry/items/accordion/accordion";
 import { Marquee } from "@/registry/items/marquee/marquee";
@@ -237,8 +238,9 @@ export default function Home() {
                   className="clay absolute inset-x-0 top-0 overflow-hidden rounded-[1.5rem] bg-card p-2 transition-transform duration-300 hover:-translate-y-2"
                   style={{ transform: `translateY(${k * 26}px) scale(${1 - (2 - k) * 0.05})`, zIndex: k }}
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element -- static thumbnail */}
-                  <img src={`/thumbs/${e.slug}.webp`} alt="" loading="lazy" decoding="async" className="aspect-[16/10] w-full rounded-[1.1rem] object-cover" />
+                  <span className="block aspect-[16/10] w-full overflow-hidden rounded-[1.1rem]">
+                    <Thumb slug={e.slug} sizes="384px" />
+                  </span>
                   <p className="flex items-center justify-between px-2 pt-2 text-sm font-semibold">
                     {e.name}
                     <span className="text-xs font-normal text-muted-foreground">{categoryLabel(e.category)}</span>
@@ -271,8 +273,7 @@ export default function Home() {
           {latest.map((e) => (
             <Link key={e.slug} href={`/components/${e.slug}`} className="clay-well group grid gap-5 rounded-[2rem] p-3 md:grid-cols-[260px_1fr]">
               <div className="relative aspect-video overflow-hidden rounded-2xl bg-[#0b0f08]">
-                {/* eslint-disable-next-line @next/next/no-img-element -- static thumbnail */}
-                <img src={`/thumbs/${e.slug}.webp`} alt="" loading="lazy" decoding="async" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <Thumb slug={e.slug} sizes="(min-width: 768px) 260px, 100vw" className="group-hover:scale-105" />
               </div>
               <div className="flex flex-col justify-between gap-4 py-2 pr-4">
                 <div>

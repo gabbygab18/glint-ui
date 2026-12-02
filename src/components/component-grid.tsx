@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { CATEGORIES, type Category, type LiteEntry } from "@/registry/types";
 import { useStats } from "@/lib/stats";
 import { Search as SearchIcon } from "@/components/site-icons";
+import { Thumb } from "@/components/thumb";
 import { Badge } from "@/registry/items/badge/badge";
 import { Button } from "@/registry/items/button/button";
 import { Input } from "@/registry/items/input/input";
@@ -160,7 +161,7 @@ export function ComponentGrid({ entries: registry }: { entries: LiteEntry[] }) {
                     exit={{ opacity: 0, scale: 0.96, filter: "blur(4px)", transition: { duration: 0.15 } }}
                     transition={{ type: "spring", bounce: 0.15, duration: 0.45, delay: Math.min(k, 8) * 0.025 }}
                   >
-                    <Card entry={e} />
+                    <Card entry={e} priority={current === 1 && k < 3} />
                   </motion.li>
                 );
               })}
@@ -178,33 +179,24 @@ export function ComponentGrid({ entries: registry }: { entries: LiteEntry[] }) {
   );
 }
 
-function Card({ entry: e }: { entry: LiteEntry }) {
-  const [broken, setBroken] = useState(false);
+function Card({ entry: e, priority = false }: { entry: LiteEntry; priority?: boolean }) {
   return (
     <Link
       href={`/components/${e.slug}`}
       className="clay group block overflow-hidden rounded-[2rem] bg-card transition-transform hover:-translate-y-1"
     >
       <div className="relative aspect-[16/10] overflow-hidden bg-[oklch(0.12_0.004_110)]">
-        {broken ? (
-          <div className="grid size-full place-items-center bg-[radial-gradient(circle_at_30%_20%,color-mix(in_oklch,var(--primary)_25%,transparent),transparent_60%)] p-6 text-center">
-            <span className="font-display text-3xl font-bold text-white/80">{e.name}</span>
-          </div>
-        ) : (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={`/thumbs/${e.slug}.webp`}
-            alt=""
-            loading="lazy"
-            decoding="async"
-            onError={() => setBroken(true)}
-            // The error can fire before hydration attaches onError; catch that case too.
-            ref={(img) => {
-              if (img?.complete && !img.naturalWidth) setBroken(true);
-            }}
-            className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-        )}
+        <Thumb
+          slug={e.slug}
+          priority={priority}
+          sizes="(min-width: 1280px) 420px, (min-width: 640px) 50vw, 100vw"
+          className="group-hover:scale-[1.03]"
+          fallback={
+            <div className="grid size-full place-items-center bg-[radial-gradient(circle_at_30%_20%,color-mix(in_oklch,var(--primary)_25%,transparent),transparent_60%)] p-6 text-center">
+              <span className="font-display text-3xl font-bold text-white/80">{e.name}</span>
+            </div>
+          }
+        />
         {e.isNew && (
           <Badge size="sm" shine className="absolute left-3 top-3">
             New
