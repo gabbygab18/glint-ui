@@ -45,6 +45,7 @@ import m_button from "../items/button/meta";
 import m_calendar from "../items/calendar/meta";
 import m_card from "../items/card/meta";
 import m_card_flip from "../items/card-flip/meta";
+import m_cart_fly from "../items/cart-fly/meta";
 import m_cascade_list from "../items/cascade-list/meta";
 import m_charge_band from "../items/charge-band/meta";
 import m_chat_thread from "../items/chat-thread/meta";
@@ -160,6 +161,7 @@ import m_hud_type from "../items/hud-type/meta";
 import m_hue_folds from "../items/hue-folds/meta";
 import m_hyperlink from "../items/hyperlink/meta";
 import m_icon_shift from "../items/icon-shift/meta";
+import m_inbox_bell from "../items/inbox-bell/meta";
 import m_infinite_canvas from "../items/infinite-canvas/meta";
 import m_ink_fluid from "../items/ink-fluid/meta";
 import m_input from "../items/input/meta";
@@ -240,6 +242,7 @@ import m_peekaboo_stars from "../items/peekaboo-stars/meta";
 import m_peel_decal from "../items/peel-decal/meta";
 import m_phosphor_wall from "../items/phosphor-wall/meta";
 import m_photo_fan from "../items/photo-fan/meta";
+import m_photo_lightbox from "../items/photo-lightbox/meta";
 import m_photo_wake from "../items/photo-wake/meta";
 import m_pin_matrix from "../items/pin-matrix/meta";
 import m_pin_pile from "../items/pin-pile/meta";
@@ -278,6 +281,7 @@ import m_ruler_input from "../items/ruler-input/meta";
 import m_satin_folds from "../items/satin-folds/meta";
 import m_scratch_reveal from "../items/scratch-reveal/meta";
 import m_scroll_area from "../items/scroll-area/meta";
+import m_scroll_toc from "../items/scroll-toc/meta";
 import m_search_cell from "../items/search-cell/meta";
 import m_select from "../items/select/meta";
 import m_sensitive_text from "../items/sensitive-text/meta";
@@ -363,6 +367,7 @@ import m_toast from "../items/toast/meta";
 import m_toggle_vault from "../items/toggle-vault/meta";
 import m_tooltip from "../items/tooltip/meta";
 import m_torch_card from "../items/torch-card/meta";
+import m_track_player from "../items/track-player/meta";
 import m_trail_range from "../items/trail-range/meta";
 import m_twine from "../items/twine/meta";
 import m_twinkle_card from "../items/twinkle-card/meta";
@@ -431,6 +436,7 @@ export const registry: RegistryEntry[] = [
   { slug: "calendar", ...m_calendar },
   { slug: "card", ...m_card },
   { slug: "card-flip", ...m_card_flip },
+  { slug: "cart-fly", ...m_cart_fly },
   { slug: "cascade-list", ...m_cascade_list },
   { slug: "charge-band", ...m_charge_band },
   { slug: "chat-thread", ...m_chat_thread },
@@ -546,6 +552,7 @@ export const registry: RegistryEntry[] = [
   { slug: "hue-folds", ...m_hue_folds },
   { slug: "hyperlink", ...m_hyperlink },
   { slug: "icon-shift", ...m_icon_shift },
+  { slug: "inbox-bell", ...m_inbox_bell },
   { slug: "infinite-canvas", ...m_infinite_canvas },
   { slug: "ink-fluid", ...m_ink_fluid },
   { slug: "input", ...m_input },
@@ -626,6 +633,7 @@ export const registry: RegistryEntry[] = [
   { slug: "peel-decal", ...m_peel_decal },
   { slug: "phosphor-wall", ...m_phosphor_wall },
   { slug: "photo-fan", ...m_photo_fan },
+  { slug: "photo-lightbox", ...m_photo_lightbox },
   { slug: "photo-wake", ...m_photo_wake },
   { slug: "pin-matrix", ...m_pin_matrix },
   { slug: "pin-pile", ...m_pin_pile },
@@ -664,6 +672,7 @@ export const registry: RegistryEntry[] = [
   { slug: "satin-folds", ...m_satin_folds },
   { slug: "scratch-reveal", ...m_scratch_reveal },
   { slug: "scroll-area", ...m_scroll_area },
+  { slug: "scroll-toc", ...m_scroll_toc },
   { slug: "search-cell", ...m_search_cell },
   { slug: "select", ...m_select },
   { slug: "sensitive-text", ...m_sensitive_text },
@@ -749,6 +758,7 @@ export const registry: RegistryEntry[] = [
   { slug: "toggle-vault", ...m_toggle_vault },
   { slug: "tooltip", ...m_tooltip },
   { slug: "torch-card", ...m_torch_card },
+  { slug: "track-player", ...m_track_player },
   { slug: "trail-range", ...m_trail_range },
   { slug: "twine", ...m_twine },
   { slug: "twinkle-card", ...m_twinkle_card },
