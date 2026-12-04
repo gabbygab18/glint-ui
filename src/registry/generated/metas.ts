@@ -47,6 +47,7 @@ import m_card from "../items/card/meta";
 import m_card_flip from "../items/card-flip/meta";
 import m_cascade_list from "../items/cascade-list/meta";
 import m_charge_band from "../items/charge-band/meta";
+import m_chat_thread from "../items/chat-thread/meta";
 import m_checkbox from "../items/checkbox/meta";
 import m_checklist_cell from "../items/checklist-cell/meta";
 import m_chip_input from "../items/chip-input/meta";
@@ -60,6 +61,7 @@ import m_collapsible from "../items/collapsible/meta";
 import m_column_drift from "../items/column-drift/meta";
 import m_column_lines from "../items/column-lines/meta";
 import m_commit_button from "../items/commit-button/meta";
+import m_consent_sheet from "../items/consent-sheet/meta";
 import m_constellation_loader from "../items/constellation-loader/meta";
 import m_contour_map from "../items/contour-map/meta";
 import m_cosmic_background from "../items/cosmic-background/meta";
@@ -170,6 +172,7 @@ import m_keyboard from "../items/keyboard/meta";
 import m_kinetic_testimonials from "../items/kinetic-testimonials/meta";
 import m_label from "../items/label/meta";
 import m_lamp_hero from "../items/lamp-hero/meta";
+import m_launch_countdown from "../items/launch-countdown/meta";
 import m_lava_gloss from "../items/lava-gloss/meta";
 import m_layer_stack from "../items/layer-stack/meta";
 import m_layer_swells from "../items/layer-swells/meta";
@@ -302,6 +305,7 @@ import m_spark_waves from "../items/spark-waves/meta";
 import m_spectrum_burst from "../items/spectrum-burst/meta";
 import m_spike_blob from "../items/spike-blob/meta";
 import m_spiral_stars from "../items/spiral-stars/meta";
+import m_split_compare from "../items/split-compare/meta";
 import m_splitter from "../items/splitter/meta";
 import m_sprout_menu from "../items/sprout-menu/meta";
 import m_squares_grid from "../items/squares-grid/meta";
@@ -353,6 +357,7 @@ import m_tile_smear from "../items/tile-smear/meta";
 import m_tilt_blocks from "../items/tilt-blocks/meta";
 import m_tilt_card from "../items/tilt-card/meta";
 import m_timeline from "../items/timeline/meta";
+import m_tint_picker from "../items/tint-picker/meta";
 import m_tint_type from "../items/tint-type/meta";
 import m_toast from "../items/toast/meta";
 import m_toggle_vault from "../items/toggle-vault/meta";
@@ -428,6 +433,7 @@ export const registry: RegistryEntry[] = [
   { slug: "card-flip", ...m_card_flip },
   { slug: "cascade-list", ...m_cascade_list },
   { slug: "charge-band", ...m_charge_band },
+  { slug: "chat-thread", ...m_chat_thread },
   { slug: "checkbox", ...m_checkbox },
   { slug: "checklist-cell", ...m_checklist_cell },
   { slug: "chip-input", ...m_chip_input },
@@ -441,6 +447,7 @@ export const registry: RegistryEntry[] = [
   { slug: "column-drift", ...m_column_drift },
   { slug: "column-lines", ...m_column_lines },
   { slug: "commit-button", ...m_commit_button },
+  { slug: "consent-sheet", ...m_consent_sheet },
   { slug: "constellation-loader", ...m_constellation_loader },
   { slug: "contour-map", ...m_contour_map },
   { slug: "cosmic-background", ...m_cosmic_background },
@@ -551,6 +558,7 @@ export const registry: RegistryEntry[] = [
   { slug: "kinetic-testimonials", ...m_kinetic_testimonials },
   { slug: "label", ...m_label },
   { slug: "lamp-hero", ...m_lamp_hero },
+  { slug: "launch-countdown", ...m_launch_countdown },
   { slug: "lava-gloss", ...m_lava_gloss },
   { slug: "layer-stack", ...m_layer_stack },
   { slug: "layer-swells", ...m_layer_swells },
@@ -683,6 +691,7 @@ export const registry: RegistryEntry[] = [
   { slug: "spectrum-burst", ...m_spectrum_burst },
   { slug: "spike-blob", ...m_spike_blob },
   { slug: "spiral-stars", ...m_spiral_stars },
+  { slug: "split-compare", ...m_split_compare },
   { slug: "splitter", ...m_splitter },
   { slug: "sprout-menu", ...m_sprout_menu },
   { slug: "squares-grid", ...m_squares_grid },
@@ -734,6 +743,7 @@ export const registry: RegistryEntry[] = [
   { slug: "tilt-blocks", ...m_tilt_blocks },
   { slug: "tilt-card", ...m_tilt_card },
   { slug: "timeline", ...m_timeline },
+  { slug: "tint-picker", ...m_tint_picker },
   { slug: "tint-type", ...m_tint_type },
   { slug: "toast", ...m_toast },
   { slug: "toggle-vault", ...m_toggle_vault },
