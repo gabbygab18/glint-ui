@@ -122,6 +122,17 @@ if (process.env.EVAL) {
   const r = await send("Runtime.evaluate", { expression: process.env.EVAL, returnByValue: true, awaitPromise: true });
   console.log(JSON.stringify(r.result?.value ?? r.exceptionDetails?.text ?? r, null, 1));
 }
+// DRAG=x1,y1,x2,y2 presses at the first point, flicks to the second and lets go (e.g. to throw something).
+if (process.env.DRAG) {
+  const [x1, y1, x2, y2] = process.env.DRAG.split(",").map(Number);
+  await send("Input.dispatchMouseEvent", { type: "mousePressed", x: x1, y: y1, button: "left", clickCount: 1 });
+  for (let k = 1; k <= 6; k++) {
+    await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: x1 + ((x2 - x1) * k) / 6, y: y1 + ((y2 - y1) * k) / 6, button: "left", buttons: 1 });
+    await sleep(12);
+  }
+  await send("Input.dispatchMouseEvent", { type: "mouseReleased", x: x2, y: y2, button: "left", clickCount: 1 });
+  await sleep(150);
+}
 // CLICK=x,y clicks once before the screenshot (e.g. to open a popover).
 if (process.env.CLICK) {
   const [x, y] = process.env.CLICK.split(",").map(Number);
