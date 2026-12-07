@@ -13,8 +13,11 @@ import m_arc_marquee from "../items/arc-marquee/meta";
 import m_arc_sidebar from "../items/arc-sidebar/meta";
 import m_ascii_text from "../items/ascii-text/meta";
 import m_ask_box from "../items/ask-box/meta";
+import m_ask_steps from "../items/ask-steps/meta";
 import m_aspect_ratio from "../items/aspect-ratio/meta";
+import m_at_mention from "../items/at-mention/meta";
 import m_aurora_dots from "../items/aurora-dots/meta";
+import m_avail_card from "../items/avail-card/meta";
 import m_avatar from "../items/avatar/meta";
 import m_avatar_group from "../items/avatar-group/meta";
 import m_background_paths from "../items/background-paths/meta";
@@ -68,6 +71,7 @@ import m_contour_map from "../items/contour-map/meta";
 import m_cosmic_background from "../items/cosmic-background/meta";
 import m_crease_type from "../items/crease-type/meta";
 import m_crt_warp from "../items/crt-warp/meta";
+import m_crumb_fold from "../items/crumb-fold/meta";
 import m_crumple_delete from "../items/crumple-delete/meta";
 import m_current_trace from "../items/current-trace/meta";
 import m_cursor_highlight from "../items/cursor-highlight/meta";
@@ -94,6 +98,7 @@ import m_electric_text from "../items/electric-text/meta";
 import m_ellipse_photos from "../items/ellipse-photos/meta";
 import m_ember_cells from "../items/ember-cells/meta";
 import m_ember_path from "../items/ember-path/meta";
+import m_emoji_tray from "../items/emoji-tray/meta";
 import m_enter_view from "../items/enter-view/meta";
 import m_expand_search from "../items/expand-search/meta";
 import m_expandable_cards from "../items/expandable-cards/meta";
@@ -106,6 +111,7 @@ import m_file_drop from "../items/file-drop/meta";
 import m_file_lift from "../items/file-lift/meta";
 import m_file_pocket from "../items/file-pocket/meta";
 import m_filings from "../items/filings/meta";
+import m_fill_dots from "../items/fill-dots/meta";
 import m_film_grain from "../items/film-grain/meta";
 import m_fizz_menu from "../items/fizz-menu/meta";
 import m_flashy_card from "../items/flashy-card/meta";
@@ -115,6 +121,7 @@ import m_fling_confirm from "../items/fling-confirm/meta";
 import m_fling_toast from "../items/fling-toast/meta";
 import m_flip_flow from "../items/flip-flow/meta";
 import m_flip_stack from "../items/flip-stack/meta";
+import m_float_pane from "../items/float-pane/meta";
 import m_flock_trail from "../items/flock-trail/meta";
 import m_flood_pills from "../items/flood-pills/meta";
 import m_focus_outline from "../items/focus-outline/meta";
@@ -153,6 +160,8 @@ import m_halo_rings from "../items/halo-rings/meta";
 import m_haze_shafts from "../items/haze-shafts/meta";
 import m_heat_haze from "../items/heat-haze/meta";
 import m_helix_cards from "../items/helix-cards/meta";
+import m_histo_range from "../items/histo-range/meta";
+import m_hold_talk from "../items/hold-talk/meta";
 import m_hold_to_confirm from "../items/hold-to-confirm/meta";
 import m_holo_badge from "../items/holo-badge/meta";
 import m_hover_card from "../items/hover-card/meta";
@@ -164,6 +173,7 @@ import m_icon_shift from "../items/icon-shift/meta";
 import m_inbox_bell from "../items/inbox-bell/meta";
 import m_infinite_canvas from "../items/infinite-canvas/meta";
 import m_ink_fluid from "../items/ink-fluid/meta";
+import m_inline_edit from "../items/inline-edit/meta";
 import m_input from "../items/input/meta";
 import m_input_otp from "../items/input-otp/meta";
 import m_interactive_input from "../items/interactive-input/meta";
@@ -174,6 +184,7 @@ import m_keyboard from "../items/keyboard/meta";
 import m_kinetic_testimonials from "../items/kinetic-testimonials/meta";
 import m_label from "../items/label/meta";
 import m_lamp_hero from "../items/lamp-hero/meta";
+import m_lane_board from "../items/lane-board/meta";
 import m_launch_countdown from "../items/launch-countdown/meta";
 import m_lava_gloss from "../items/lava-gloss/meta";
 import m_layer_stack from "../items/layer-stack/meta";
@@ -215,6 +226,7 @@ import m_motion_cards from "../items/motion-cards/meta";
 import m_motion_grid from "../items/motion-grid/meta";
 import m_motion_navbar from "../items/motion-navbar/meta";
 import m_moving_lines from "../items/moving-lines/meta";
+import m_mull_status from "../items/mull-status/meta";
 import m_navbar_flow from "../items/navbar-flow/meta";
 import m_near_bold from "../items/near-bold/meta";
 import m_neon_checker from "../items/neon-checker/meta";
@@ -227,6 +239,7 @@ import m_number_ticker from "../items/number-ticker/meta";
 import m_odometer from "../items/odometer/meta";
 import m_oil_film from "../items/oil-film/meta";
 import m_orb_button from "../items/orb-button/meta";
+import m_orbit_steps from "../items/orbit-steps/meta";
 import m_otp_reels from "../items/otp-reels/meta";
 import m_outline_fill from "../items/outline-fill/meta";
 import m_page_transition from "../items/page-transition/meta";
@@ -238,6 +251,7 @@ import m_parallax_strings from "../items/parallax-strings/meta";
 import m_passcode_pad from "../items/passcode-pad/meta";
 import m_pastel_curtains from "../items/pastel-curtains/meta";
 import m_pattern_shift from "../items/pattern-shift/meta";
+import m_pay_card from "../items/pay-card/meta";
 import m_peekaboo_stars from "../items/peekaboo-stars/meta";
 import m_peel_decal from "../items/peel-decal/meta";
 import m_phosphor_wall from "../items/phosphor-wall/meta";
@@ -250,6 +264,7 @@ import m_pixel_background from "../items/pixel-background/meta";
 import m_pixel_highlight from "../items/pixel-highlight/meta";
 import m_pixel_shock from "../items/pixel-shock/meta";
 import m_poll_card from "../items/poll-card/meta";
+import m_pomo_ring from "../items/pomo-ring/meta";
 import m_pop_check from "../items/pop-check/meta";
 import m_popover from "../items/popover/meta";
 import m_poster_stream from "../items/poster-stream/meta";
@@ -261,6 +276,7 @@ import m_pull_hover from "../items/pull-hover/meta";
 import m_radial_flow from "../items/radial-flow/meta";
 import m_radial_socials from "../items/radial-socials/meta";
 import m_radio_group from "../items/radio-group/meta";
+import m_rank_shift from "../items/rank-shift/meta";
 import m_reaction_bar from "../items/reaction-bar/meta";
 import m_read_focus from "../items/read-focus/meta";
 import m_reasoning_trace from "../items/reasoning-trace/meta";
@@ -279,16 +295,20 @@ import m_row_slide from "../items/row-slide/meta";
 import m_rubber_range from "../items/rubber-range/meta";
 import m_ruler_input from "../items/ruler-input/meta";
 import m_satin_folds from "../items/satin-folds/meta";
+import m_save_dock from "../items/save-dock/meta";
 import m_scratch_reveal from "../items/scratch-reveal/meta";
 import m_scroll_area from "../items/scroll-area/meta";
+import m_scroll_map from "../items/scroll-map/meta";
 import m_scroll_toc from "../items/scroll-toc/meta";
 import m_search_cell from "../items/search-cell/meta";
+import m_seat_map from "../items/seat-map/meta";
 import m_select from "../items/select/meta";
 import m_sensitive_text from "../items/sensitive-text/meta";
 import m_separator from "../items/separator/meta";
 import m_sheen_card from "../items/sheen-card/meta";
 import m_sheen_type from "../items/sheen-type/meta";
 import m_sheet from "../items/sheet/meta";
+import m_shell_replay from "../items/shell-replay/meta";
 import m_shiny_button from "../items/shiny-button/meta";
 import m_shuffle_text from "../items/shuffle-text/meta";
 import m_shy_button from "../items/shy-button/meta";
@@ -311,11 +331,13 @@ import m_spike_blob from "../items/spike-blob/meta";
 import m_spiral_stars from "../items/spiral-stars/meta";
 import m_split_compare from "../items/split-compare/meta";
 import m_splitter from "../items/splitter/meta";
+import m_spot_tour from "../items/spot-tour/meta";
 import m_sprout_menu from "../items/sprout-menu/meta";
 import m_squares_grid from "../items/squares-grid/meta";
 import m_squash_toggle from "../items/squash-toggle/meta";
 import m_stagger_button from "../items/stagger-button/meta";
 import m_stagger_chars from "../items/stagger-chars/meta";
+import m_star_rate from "../items/star-rate/meta";
 import m_state_icon from "../items/state-icon/meta";
 import m_static_type from "../items/static-type/meta";
 import m_stats_carousel from "../items/stats-carousel/meta";
@@ -358,6 +380,7 @@ import m_theme_toggle from "../items/theme-toggle/meta";
 import m_thunder_loader from "../items/thunder-loader/meta";
 import m_tide_lines from "../items/tide-lines/meta";
 import m_tile_smear from "../items/tile-smear/meta";
+import m_till_receipt from "../items/till-receipt/meta";
 import m_tilt_blocks from "../items/tilt-blocks/meta";
 import m_tilt_card from "../items/tilt-card/meta";
 import m_timeline from "../items/timeline/meta";
@@ -365,6 +388,7 @@ import m_tint_picker from "../items/tint-picker/meta";
 import m_tint_type from "../items/tint-type/meta";
 import m_toast from "../items/toast/meta";
 import m_toggle_vault from "../items/toggle-vault/meta";
+import m_token_gauge from "../items/token-gauge/meta";
 import m_tooltip from "../items/tooltip/meta";
 import m_torch_card from "../items/torch-card/meta";
 import m_track_player from "../items/track-player/meta";
@@ -375,6 +399,7 @@ import m_typewriter from "../items/typewriter/meta";
 import m_unblur_heading from "../items/unblur-heading/meta";
 import m_undo_bar from "../items/undo-bar/meta";
 import m_updraft_dust from "../items/updraft-dust/meta";
+import m_uptime_strip from "../items/uptime-strip/meta";
 import m_venom_beam from "../items/venom-beam/meta";
 import m_vercel_card from "../items/vercel-card/meta";
 import m_warp_highway from "../items/warp-highway/meta";
@@ -404,8 +429,11 @@ export const registry: RegistryEntry[] = [
   { slug: "arc-sidebar", ...m_arc_sidebar },
   { slug: "ascii-text", ...m_ascii_text },
   { slug: "ask-box", ...m_ask_box },
+  { slug: "ask-steps", ...m_ask_steps },
   { slug: "aspect-ratio", ...m_aspect_ratio },
+  { slug: "at-mention", ...m_at_mention },
   { slug: "aurora-dots", ...m_aurora_dots },
+  { slug: "avail-card", ...m_avail_card },
   { slug: "avatar", ...m_avatar },
   { slug: "avatar-group", ...m_avatar_group },
   { slug: "background-paths", ...m_background_paths },
@@ -459,6 +487,7 @@ export const registry: RegistryEntry[] = [
   { slug: "cosmic-background", ...m_cosmic_background },
   { slug: "crease-type", ...m_crease_type },
   { slug: "crt-warp", ...m_crt_warp },
+  { slug: "crumb-fold", ...m_crumb_fold },
   { slug: "crumple-delete", ...m_crumple_delete },
   { slug: "current-trace", ...m_current_trace },
   { slug: "cursor-highlight", ...m_cursor_highlight },
@@ -485,6 +514,7 @@ export const registry: RegistryEntry[] = [
   { slug: "ellipse-photos", ...m_ellipse_photos },
   { slug: "ember-cells", ...m_ember_cells },
   { slug: "ember-path", ...m_ember_path },
+  { slug: "emoji-tray", ...m_emoji_tray },
   { slug: "enter-view", ...m_enter_view },
   { slug: "expand-search", ...m_expand_search },
   { slug: "expandable-cards", ...m_expandable_cards },
@@ -497,6 +527,7 @@ export const registry: RegistryEntry[] = [
   { slug: "file-lift", ...m_file_lift },
   { slug: "file-pocket", ...m_file_pocket },
   { slug: "filings", ...m_filings },
+  { slug: "fill-dots", ...m_fill_dots },
   { slug: "film-grain", ...m_film_grain },
   { slug: "fizz-menu", ...m_fizz_menu },
   { slug: "flashy-card", ...m_flashy_card },
@@ -506,6 +537,7 @@ export const registry: RegistryEntry[] = [
   { slug: "fling-toast", ...m_fling_toast },
   { slug: "flip-flow", ...m_flip_flow },
   { slug: "flip-stack", ...m_flip_stack },
+  { slug: "float-pane", ...m_float_pane },
   { slug: "flock-trail", ...m_flock_trail },
   { slug: "flood-pills", ...m_flood_pills },
   { slug: "focus-outline", ...m_focus_outline },
@@ -544,6 +576,8 @@ export const registry: RegistryEntry[] = [
   { slug: "haze-shafts", ...m_haze_shafts },
   { slug: "heat-haze", ...m_heat_haze },
   { slug: "helix-cards", ...m_helix_cards },
+  { slug: "histo-range", ...m_histo_range },
+  { slug: "hold-talk", ...m_hold_talk },
   { slug: "hold-to-confirm", ...m_hold_to_confirm },
   { slug: "holo-badge", ...m_holo_badge },
   { slug: "hover-card", ...m_hover_card },
@@ -555,6 +589,7 @@ export const registry: RegistryEntry[] = [
   { slug: "inbox-bell", ...m_inbox_bell },
   { slug: "infinite-canvas", ...m_infinite_canvas },
   { slug: "ink-fluid", ...m_ink_fluid },
+  { slug: "inline-edit", ...m_inline_edit },
   { slug: "input", ...m_input },
   { slug: "input-otp", ...m_input_otp },
   { slug: "interactive-input", ...m_interactive_input },
@@ -565,6 +600,7 @@ export const registry: RegistryEntry[] = [
   { slug: "kinetic-testimonials", ...m_kinetic_testimonials },
   { slug: "label", ...m_label },
   { slug: "lamp-hero", ...m_lamp_hero },
+  { slug: "lane-board", ...m_lane_board },
   { slug: "launch-countdown", ...m_launch_countdown },
   { slug: "lava-gloss", ...m_lava_gloss },
   { slug: "layer-stack", ...m_layer_stack },
@@ -606,6 +642,7 @@ export const registry: RegistryEntry[] = [
   { slug: "motion-grid", ...m_motion_grid },
   { slug: "motion-navbar", ...m_motion_navbar },
   { slug: "moving-lines", ...m_moving_lines },
+  { slug: "mull-status", ...m_mull_status },
   { slug: "navbar-flow", ...m_navbar_flow },
   { slug: "near-bold", ...m_near_bold },
   { slug: "neon-checker", ...m_neon_checker },
@@ -618,6 +655,7 @@ export const registry: RegistryEntry[] = [
   { slug: "odometer", ...m_odometer },
   { slug: "oil-film", ...m_oil_film },
   { slug: "orb-button", ...m_orb_button },
+  { slug: "orbit-steps", ...m_orbit_steps },
   { slug: "otp-reels", ...m_otp_reels },
   { slug: "outline-fill", ...m_outline_fill },
   { slug: "page-transition", ...m_page_transition },
@@ -629,6 +667,7 @@ export const registry: RegistryEntry[] = [
   { slug: "passcode-pad", ...m_passcode_pad },
   { slug: "pastel-curtains", ...m_pastel_curtains },
   { slug: "pattern-shift", ...m_pattern_shift },
+  { slug: "pay-card", ...m_pay_card },
   { slug: "peekaboo-stars", ...m_peekaboo_stars },
   { slug: "peel-decal", ...m_peel_decal },
   { slug: "phosphor-wall", ...m_phosphor_wall },
@@ -641,6 +680,7 @@ export const registry: RegistryEntry[] = [
   { slug: "pixel-highlight", ...m_pixel_highlight },
   { slug: "pixel-shock", ...m_pixel_shock },
   { slug: "poll-card", ...m_poll_card },
+  { slug: "pomo-ring", ...m_pomo_ring },
   { slug: "pop-check", ...m_pop_check },
   { slug: "popover", ...m_popover },
   { slug: "poster-stream", ...m_poster_stream },
@@ -652,6 +692,7 @@ export const registry: RegistryEntry[] = [
   { slug: "radial-flow", ...m_radial_flow },
   { slug: "radial-socials", ...m_radial_socials },
   { slug: "radio-group", ...m_radio_group },
+  { slug: "rank-shift", ...m_rank_shift },
   { slug: "reaction-bar", ...m_reaction_bar },
   { slug: "read-focus", ...m_read_focus },
   { slug: "reasoning-trace", ...m_reasoning_trace },
@@ -670,16 +711,20 @@ export const registry: RegistryEntry[] = [
   { slug: "rubber-range", ...m_rubber_range },
   { slug: "ruler-input", ...m_ruler_input },
   { slug: "satin-folds", ...m_satin_folds },
+  { slug: "save-dock", ...m_save_dock },
   { slug: "scratch-reveal", ...m_scratch_reveal },
   { slug: "scroll-area", ...m_scroll_area },
+  { slug: "scroll-map", ...m_scroll_map },
   { slug: "scroll-toc", ...m_scroll_toc },
   { slug: "search-cell", ...m_search_cell },
+  { slug: "seat-map", ...m_seat_map },
   { slug: "select", ...m_select },
   { slug: "sensitive-text", ...m_sensitive_text },
   { slug: "separator", ...m_separator },
   { slug: "sheen-card", ...m_sheen_card },
   { slug: "sheen-type", ...m_sheen_type },
   { slug: "sheet", ...m_sheet },
+  { slug: "shell-replay", ...m_shell_replay },
   { slug: "shiny-button", ...m_shiny_button },
   { slug: "shuffle-text", ...m_shuffle_text },
   { slug: "shy-button", ...m_shy_button },
@@ -702,11 +747,13 @@ export const registry: RegistryEntry[] = [
   { slug: "spiral-stars", ...m_spiral_stars },
   { slug: "split-compare", ...m_split_compare },
   { slug: "splitter", ...m_splitter },
+  { slug: "spot-tour", ...m_spot_tour },
   { slug: "sprout-menu", ...m_sprout_menu },
   { slug: "squares-grid", ...m_squares_grid },
   { slug: "squash-toggle", ...m_squash_toggle },
   { slug: "stagger-button", ...m_stagger_button },
   { slug: "stagger-chars", ...m_stagger_chars },
+  { slug: "star-rate", ...m_star_rate },
   { slug: "state-icon", ...m_state_icon },
   { slug: "static-type", ...m_static_type },
   { slug: "stats-carousel", ...m_stats_carousel },
@@ -749,6 +796,7 @@ export const registry: RegistryEntry[] = [
   { slug: "thunder-loader", ...m_thunder_loader },
   { slug: "tide-lines", ...m_tide_lines },
   { slug: "tile-smear", ...m_tile_smear },
+  { slug: "till-receipt", ...m_till_receipt },
   { slug: "tilt-blocks", ...m_tilt_blocks },
   { slug: "tilt-card", ...m_tilt_card },
   { slug: "timeline", ...m_timeline },
@@ -756,6 +804,7 @@ export const registry: RegistryEntry[] = [
   { slug: "tint-type", ...m_tint_type },
   { slug: "toast", ...m_toast },
   { slug: "toggle-vault", ...m_toggle_vault },
+  { slug: "token-gauge", ...m_token_gauge },
   { slug: "tooltip", ...m_tooltip },
   { slug: "torch-card", ...m_torch_card },
   { slug: "track-player", ...m_track_player },
@@ -766,6 +815,7 @@ export const registry: RegistryEntry[] = [
   { slug: "unblur-heading", ...m_unblur_heading },
   { slug: "undo-bar", ...m_undo_bar },
   { slug: "updraft-dust", ...m_updraft_dust },
+  { slug: "uptime-strip", ...m_uptime_strip },
   { slug: "venom-beam", ...m_venom_beam },
   { slug: "vercel-card", ...m_vercel_card },
   { slug: "warp-highway", ...m_warp_highway },
