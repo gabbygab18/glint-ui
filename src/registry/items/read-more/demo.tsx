@@ -1,12 +1,23 @@
 "use client";
 
+import { useId } from "react";
 import { ReadMore } from "./read-more";
 
 export default function Demo(p: Record<string, unknown>) {
+  const id = `m${useId().replace(/[^\w-]/g, "")}`;
   return (
     <article className="w-[min(26rem,90vw)] rounded-3xl border border-border bg-card p-5 text-card-foreground shadow-xl">
       <div className="mb-3 flex items-center gap-3">
-        <span className="grid size-10 place-items-center rounded-full bg-primary/15 text-lg">🧭</span>
+        <span className="grid size-10 place-items-center rounded-full bg-primary/15 text-primary">
+          {/* Filled compass from the Glint icon set. */}
+          <svg viewBox="0 0 24 24" className="size-5" aria-hidden>
+            <mask id={id} maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+              <rect width="24" height="24" fill="#fff" />
+              <path d="m15.5 8.5-2 5-5 2 2-5Z" fill="none" stroke="#000" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+            </mask>
+            <path mask={`url(#${id})`} d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0Z" fill="currentColor" stroke="currentColor" strokeWidth={2} />
+          </svg>
+        </span>
         <div>
           <p className="text-sm font-semibold">Field notes: the north ridge</p>
           <p className="text-xs text-muted-foreground">6 min read</p>

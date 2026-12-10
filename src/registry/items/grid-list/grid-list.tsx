@@ -59,20 +59,20 @@ export function GridList({ items, defaultView = "grid", tileWidth = 120, onViewC
                 className={cn("relative grid size-8 place-items-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring", view === v ? "text-foreground" : "text-muted-foreground hover:text-foreground")}
               >
                 {view === v && <motion.span layoutId="gl-pill" className="absolute inset-0 rounded-lg bg-background shadow-sm" />}
-                <svg viewBox="0 0 24 24" className="relative size-4" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" aria-hidden>
+                {/* Filled glyphs from the Glint icon set. */}
+                <svg viewBox="0 0 24 24" className="relative size-4" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   {v === "grid" ? (
-                    <>
-                      <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" />
-                      <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />
-                      <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" />
-                      <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" />
-                    </>
+                    <path
+                      transform="matrix(1.13 0 0 1.13 -1.56 -1.56)"
+                      fill="currentColor"
+                      strokeWidth={1.8}
+                      d="M6 4h2.5a2 2 0 0 1 2 2v2.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm9.5 0H18a2 2 0 0 1 2 2v2.5a2 2 0 0 1-2 2h-2.5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM6 13.5h2.5a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2 2 0 0 1 2-2Zm9.5 0H18a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-2.5a2 2 0 0 1-2-2v-2.5a2 2 0 0 1 2-2Z"
+                    />
                   ) : (
-                    <>
-                      <rect x="4" y="5" width="4" height="4" rx="1" />
-                      <rect x="4" y="15" width="4" height="4" rx="1" />
-                      <path d="M11 7h9M11 17h9" />
-                    </>
+                    <g transform="matrix(1.06 0 0 1.06 -0.72 -0.72)" strokeWidth={1.9}>
+                      <path fill="currentColor" d="M3.5 6a1 1 0 1 0 2 0 1 1 0 1 0-2 0Zm0 6a1 1 0 1 0 2 0 1 1 0 1 0-2 0Zm0 6a1 1 0 1 0 2 0 1 1 0 1 0-2 0Z" />
+                      <path fill="none" d="M9 6h11M9 12h11M9 18h11" />
+                    </g>
                   )}
                 </svg>
               </button>
@@ -91,10 +91,14 @@ export function GridList({ items, defaultView = "grid", tileWidth = 120, onViewC
               >
                 <motion.div
                   layout
-                  className={cn("relative grid shrink-0 place-items-center overflow-hidden bg-muted bg-cover bg-center", grid ? "aspect-square w-full text-4xl" : "size-11 text-xl")}
+                  className={cn("relative grid shrink-0 place-items-center overflow-hidden bg-muted bg-cover bg-center", grid ? "aspect-square w-full" : "size-11")}
                   style={{ borderRadius: grid ? 16 : 10, background: it.image ? `center / cover url(${it.image})` : it.background }}
                 >
-                  {it.mark && <motion.span layout="position" aria-hidden>{it.mark}</motion.span>}
+                  {it.mark && (
+                    <motion.span layout aria-hidden className={cn("grid place-items-center text-white/90 drop-shadow-sm [&>svg]:size-full", grid ? "size-12" : "size-5")}>
+                      {it.mark}
+                    </motion.span>
+                  )}
                 </motion.div>
                 <motion.div layout="position" className={cn("min-w-0", !grid && "flex-1")}>
                   <p className="truncate text-sm font-semibold">{it.title}</p>
