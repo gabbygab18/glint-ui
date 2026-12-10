@@ -4,7 +4,6 @@ export default {
   name: "Clock",
   category: "widgets",
   description: "An elegant analog clock with a smooth sweeping (or bouncy ticking) second hand, minute ticks, a digital readout and any IANA time zone.",
-  isNew: true,
   props: [
     { name: "timeZone", type: "select", options: ["", "Europe/London", "America/New_York", "Asia/Tokyo", "Australia/Sydney", "Asia/Manila"], default: "", description: "IANA time zone. Empty = viewer's local time." },
     { name: "label", type: "string", description: "Caption on the face. Defaults to the zone's city." },

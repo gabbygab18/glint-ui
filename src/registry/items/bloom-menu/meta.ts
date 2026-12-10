@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A button that blooms into its own menu: the pill stretches into a panel in place, the label fades into the actions, and it folds back when you pick one. Arrow keys, Home/End and Escape work.",
   dependencies: ["motion", "react-use-measure"],
-  isNew: true,
   props: [
     { name: "bounce", type: "number", min: 0, max: 0.5, step: 0.02, default: 0.2, description: "Spring bounce of the morph." },
     { name: "duration", type: "number", min: 0.2, max: 1, step: 0.02, default: 0.42, description: "Morph length in seconds." },

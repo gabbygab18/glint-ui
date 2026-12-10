@@ -4,7 +4,6 @@ export default {
   name: "Feature Showcase",
   category: "components",
   description: "Feature list with an expanding description and a filling progress bar that auto-advances, crossfading a matching visual on the side.",
-  isNew: true,
   props: [
     { name: "interval", type: "number", min: 1500, max: 12000, step: 500, default: 5000, description: "Milliseconds each feature stays active." },
     { name: "autoPlay", type: "boolean", default: true, description: "Advance to the next feature automatically." },

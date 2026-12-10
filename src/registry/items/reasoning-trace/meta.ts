@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "An AI reasoning indicator: the label ripples letter by letter, the current step shimmers past, and a click unfolds the full trace of steps.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Thinking", description: "Rippling label while running." },
     { name: "doneLabel", type: "string", default: "Thought for {s}s", description: "Label when finished; {s} becomes elapsed seconds." },

@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A conversation that plays itself: typing dots show for as long as the message would take to type, then each bubble pops in from its corner and the thread scrolls along. Starts when in view.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "typingSpeed", type: "number", min: 8, max: 80, step: 2, default: 28, description: "The other side's typing speed, in characters per second." },
     { name: "replyDelay", type: "number", min: 0.1, max: 2, step: 0.1, default: 0.6, description: "Pause before each of your own messages, in seconds." },

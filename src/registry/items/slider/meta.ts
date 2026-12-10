@@ -4,7 +4,6 @@ export default {
   name: "Slider",
   category: "primitives",
   description: "Single or range slider with springy thumbs, a value bubble, tick marks with labels, glide-to-click and full keyboard support (arrows, Page Up/Down, Home/End).",
-  isNew: true,
   props: [
     { name: "min", type: "number", min: 0, max: 50, step: 1, default: 0, description: "Lowest value." },
     { name: "max", type: "number", min: 50, max: 1000, step: 10, default: 100, description: "Highest value." },

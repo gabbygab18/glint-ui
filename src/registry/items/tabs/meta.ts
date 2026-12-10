@@ -4,7 +4,6 @@ export default {
   name: "Tabs",
   category: "primitives",
   description: "Accessible tabs with a spring-animated pill or underline indicator, roving arrow-key focus, direction-aware panel transitions and lazily mounted panels that keep their state.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "variant", type: "select", options: ["pill", "underline"], default: "pill", description: "Indicator style." },

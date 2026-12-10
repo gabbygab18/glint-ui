@@ -5,7 +5,6 @@ export default {
   category: "buttons",
   description: "A save button that shows its own progress: a fill sweeps across while the work runs, the label rolls to Saved with a drawn check, then it settles back. Errors shake and offer a retry.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Save changes", description: "Idle label." },
     { name: "busyLabel", type: "string", default: "Saving", description: "Label while working." },

@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A box that glides to the size of whatever is inside it. Swap the content and the card eases to its new width and height on a spring while the new content fades up from a blur.",
   dependencies: ["motion", "react-use-measure"],
-  isNew: true,
   props: [
     { name: "axis", type: "select", options: ["both", "height"], default: "both", description: "Which sides follow the content." },
     { name: "bounce", type: "number", min: 0, max: 0.6, step: 0.02, default: 0.18, description: "Spring bounce." },

@@ -4,7 +4,6 @@ export default {
   name: "Tooltip",
   category: "primitives",
   description: "Hover and focus tooltip in the native top layer: open delay with instant hand-off between neighbors, auto-flip placement, a tracking arrow and a springy fade-scale.",
-  isNew: true,
   props: [
     { name: "side", type: "select", options: ["top", "right", "bottom", "left"], default: "top", description: "Preferred side; flips when there is no room." },
     { name: "delay", type: "number", min: 0, max: 1500, step: 50, default: 500, description: "Hover delay before opening (ms)." },

@@ -4,7 +4,6 @@ export default {
   name: "Globe",
   category: "widgets",
   description: "A rotating dotted globe drawn on canvas, with pulsing city markers, great-circle arcs carrying travelling light, drag-to-spin inertia and a soft atmosphere.",
-  isNew: true,
   props: [
     { name: "dotColor", type: "color", default: "#94a3b8", description: "Land dot color." },
     { name: "accent", type: "color", default: "#c6ff3d", description: "Markers, arcs and atmosphere." },

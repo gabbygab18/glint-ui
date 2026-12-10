@@ -4,7 +4,6 @@ export default {
   name: "Split Compare",
   category: "components",
   description: "A before/after comparison: drag anywhere to slide the divider, or focus the handle and use the arrow keys, Home and End. Works with images, video or any content.",
-  isNew: true,
   props: [
     { name: "initial", type: "number", min: 0, max: 100, step: 1, default: 50, description: "Starting divider position, in %." },
     { name: "beforeLabel", type: "string", default: "Before", description: "Left label." },

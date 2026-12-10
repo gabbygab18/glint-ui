@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A shimmering placeholder that dissolves into the real content when loading ends: the skeleton blurs out, the content sharpens in and the box eases to its new height.",
   dependencies: ["motion", "react-use-measure"],
-  isNew: true,
   props: [
     { name: "lines", type: "number", min: 1, max: 6, step: 1, default: 3, description: "Text lines in the default placeholder." },
     { name: "avatar", type: "boolean", default: true, description: "Show a round avatar in the default placeholder." },

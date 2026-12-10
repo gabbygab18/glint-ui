@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "An incoming-call pill with pulsing rings that expands into accept and decline, then morphs into a live call timer.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "name", type: "string", default: "Maya Chen", description: "Caller name." },
     { name: "subtitle", type: "string", default: "Incoming call", description: "Line under the name while ringing." },

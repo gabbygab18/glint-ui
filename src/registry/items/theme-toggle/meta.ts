@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A day/night switch: the sun rolls across, its rays retract as a shadow bites it into a crescent, clouds drift off and stars burst out and twinkle.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 20, max: 72, step: 2, default: 32, description: "Track height in px; width is double." },
     { name: "label", type: "string", default: "Dark mode", description: "Accessible label of the switch." },

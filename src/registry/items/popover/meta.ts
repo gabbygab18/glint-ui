@@ -4,7 +4,6 @@ export default {
   name: "Popover",
   category: "primitives",
   description: "Anchored popover on the native Popover API: top-layer, light dismiss and Escape for free, smart flipping, an arrow and a spring scale-in from the trigger.",
-  isNew: true,
   props: [
     { name: "side", type: "select", options: ["bottom", "top", "right", "left"], default: "bottom", description: "Preferred side (flips when there is no room)." },
     { name: "align", type: "select", options: ["center", "start", "end"], default: "center", description: "Alignment along the trigger." },

@@ -4,7 +4,6 @@ export default {
   name: "Search Cell",
   category: "components",
   description: "A command-style search field that widens on focus and unfolds grouped, ranked results with highlighted matches, a sliding selection and full keyboard navigation.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "placeholder", type: "string", default: "Search or jump to…", description: "Input placeholder, also its accessible name." },

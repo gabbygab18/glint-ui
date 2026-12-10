@@ -4,7 +4,6 @@ export default {
   name: "Button",
   category: "primitives",
   description: "shadcn-style button with six variants, a tactile press, icon slots and a loading spinner that slides the label aside.",
-  isNew: true,
   dependencies: ["lucide-react"],
   props: [
     { name: "children", type: "string", default: "Deploy now", description: "Label." },

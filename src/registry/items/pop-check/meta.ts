@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Checkbox that squashes on press, pops and wobbles when checked, floods with color from the center and springs its tick in with a spark burst.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Ship it", description: "Label text (any node)." },
     { name: "defaultChecked", type: "boolean", default: false, description: "Initial state when uncontrolled." },

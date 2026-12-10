@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Crop frame with springy corner handles that magnetically snap to edges, thirds and center, with snap guides and a live pixel-size readout.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "naturalWidth", type: "number", min: 100, max: 6000, step: 10, default: 1600, description: "Real image width in px (readout units)." },
     { name: "naturalHeight", type: "number", min: 100, max: 6000, step: 10, default: 1000, description: "Real image height in px." },

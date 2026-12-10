@@ -4,7 +4,6 @@ export default {
   name: "Badge",
   category: "primitives",
   description: "Compact status label in six variants with an optional live dot, pulse ring and a glinting shine sweep.",
-  isNew: true,
   props: [
     { name: "children", type: "string", default: "Live", description: "Badge text." },
     { name: "variant", type: "select", options: ["default", "secondary", "outline", "success", "warning", "destructive"], default: "default", description: "Color scheme." },

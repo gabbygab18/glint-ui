@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Deleting a note scrunches it into a paper ball that arcs into a bin, whose lid flips open and wobbles shut. Undo tosses it back out and smooths it flat.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Grocery list", description: "Note title." },
     { name: "body", type: "string", default: "Oat milk, lemons, basil, the good sourdough, something for Sunday.", description: "Note text." },

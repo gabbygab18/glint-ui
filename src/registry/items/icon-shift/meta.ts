@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Swaps one icon for another in place: the old one shrinks, blurs and turns away while the new one turns in and pops to size. Wrap any icon and change its key.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "rotate", type: "number", min: 0, max: 180, step: 5, default: 45, description: "Degrees the icons turn while swapping." },
     { name: "blur", type: "number", min: 0, max: 12, step: 1, default: 4, description: "Blur in px at the swap's start and end." },

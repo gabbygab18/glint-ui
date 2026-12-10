@@ -4,7 +4,6 @@ export default {
   name: "Thunder Loader",
   category: "micro-interactions",
   description: "A lightning bolt that charges up in stuttering surges while arcs crackle around it, then flashes white, throws sparks and discharges. Pass progress for a determinate meter.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 24, max: 240, step: 4, default: 96, description: "Px." },
     { name: "color", type: "color", default: "#facc15", description: "Charge color." },

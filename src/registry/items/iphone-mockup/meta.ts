@@ -4,7 +4,6 @@ export default {
   name: "iPhone Mockup",
   category: "widgets",
   description: "A realistic, pure-CSS titanium phone frame with dynamic island, side buttons, status bar and a moving glass glare that tilts toward the pointer. Renders any children or an image as the screen.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "color", type: "select", options: ["natural", "black", "white", "blue", "desert"], default: "natural", description: "Titanium finish." },

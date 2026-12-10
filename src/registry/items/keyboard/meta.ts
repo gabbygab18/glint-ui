@@ -4,7 +4,6 @@ export default {
   name: "Keyboard",
   category: "widgets",
   description: "A realistic compact keyboard whose keycaps sink and glow with backlight when you press the matching physical keys or click them, with a live typing strip and caps-lock LED.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 24, max: 56, step: 1, default: 40, description: "Key unit in px (board is 15 units wide)." },
     { name: "accent", type: "color", default: "#c6ff3d", description: "Backlight color of pressed keys." },

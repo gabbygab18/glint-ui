@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A password field with a segmented strength meter that fills and warms toward green as rules are met, a rolling verdict word, a rule checklist and a show/hide toggle.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Password", description: "Field label." },
     { name: "placeholder", type: "string", default: "Create a password", description: "Placeholder text." },

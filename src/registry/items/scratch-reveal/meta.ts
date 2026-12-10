@@ -4,7 +4,6 @@ export default {
   name: "Scratch Reveal",
   category: "micro-interactions",
   description: "A scratch-off card: drag across the metallic foil to rub it away, and once enough is gone the rest fades off to show what is underneath. Includes a Reveal button for keyboard users.",
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Scratch here", description: "Text printed on the foil." },
     { name: "brush", type: "number", min: 8, max: 48, step: 2, default: 22, description: "Brush radius in px." },

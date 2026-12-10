@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A snackbar for reversible actions: it springs up after a delete while a ring counts down the seconds left to undo. Hovering or focusing it pauses the clock.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "duration", type: "number", min: 2, max: 15, step: 1, default: 5, description: "Seconds before the action is final." },
     { name: "actionLabel", type: "string", default: "Undo", description: "Undo button text." },

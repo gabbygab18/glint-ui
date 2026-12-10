@@ -4,7 +4,6 @@ export default {
   name: "Morning Widget",
   category: "widgets",
   description: "A squircle card on a drifting sunrise mesh that greets you by name, rolls a live clock digit by digit and rotates motivational lines.",
-  isNew: true,
   dependencies: ["motion", "lucide-react", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

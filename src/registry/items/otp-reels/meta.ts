@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A one-time code input where each digit spins in like a slot reel, shakes on a wrong code and glows on success.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "length", type: "number", min: 4, max: 8, step: 1, default: 6, description: "Number of digits." },
     { name: "successColor", type: "color", default: "#22c55e", description: "Glow color on success." },

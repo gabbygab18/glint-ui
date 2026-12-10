@@ -4,7 +4,6 @@ export default {
   name: "Table",
   category: "primitives",
   description: "Data table with sortable headers (flipping chevron arrows), rows that glide into their new order, hover and selection states with animated checkboxes and a sticky blurred header.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "selectable", type: "boolean", default: true, description: "Checkbox column with select-all." },

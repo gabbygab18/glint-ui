@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A radio group with one gooey dot that stretches as it slides to the new option, splats on landing and jiggles back into shape.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Plan", description: "Group label." },
     { name: "defaultValue", type: "select", options: ["starter", "pro", "enterprise"], default: "pro", description: "Initial value when uncontrolled." },

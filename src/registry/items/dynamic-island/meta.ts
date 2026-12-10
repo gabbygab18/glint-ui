@@ -4,7 +4,6 @@ export default {
   name: "Dynamic Island",
   category: "widgets",
   description: "A squircle pill that eases into a slab when tapped, swaps its content on the way, and glows red on alert.",
-  isNew: true,
   dependencies: ["motion", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

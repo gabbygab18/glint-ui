@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A tag field where Enter or a comma pops text into a chip, the others slide aside when one leaves, a duplicate shakes the existing chip, and Backspace marks then removes the last one.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Tags", description: "Field label." },
     { name: "placeholder", type: "string", default: "Add a tag…", description: "Placeholder text." },

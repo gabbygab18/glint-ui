@@ -5,7 +5,6 @@ export default {
   category: "widgets",
   description: "Concentric progress rings that fill when they scroll into view, each a beat after the last, while the center counts up to the outer ring's percent. With a legend.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 120, max: 320, step: 10, default: 200, description: "Diameter in px." },
     { name: "thickness", type: "number", min: 6, max: 28, step: 1, default: 16, description: "Ring thickness in px." },

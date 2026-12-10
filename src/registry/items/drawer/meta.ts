@@ -4,7 +4,6 @@ export default {
   name: "Drawer",
   category: "primitives",
   description: "Bottom sheet on the native <dialog> that springs up, drags with a rubber-band feel, snaps to heights, and flicks down to dismiss while the backdrop fades with it.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "snapPoints", type: "string", default: "0.55, 1", description: "Resting heights as fractions of the sheet, number[] in code. Component default [1]; this demo uses [0.55, 1]." },

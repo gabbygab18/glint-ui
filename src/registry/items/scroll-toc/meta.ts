@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A table of contents that follows the reader. The current section gets a sliding marker, a progress line fills as you read, and clicking an entry scrolls smoothly to it. Works with the window or any scrolling box.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "On this page", description: "Heading above the list." },
     { name: "progress", type: "boolean", default: true, description: "Show the reading-progress line." },

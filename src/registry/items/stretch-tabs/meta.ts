@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Segmented control whose pill indicator stretches like rubber toward the new option, thins out as it pulls, then snaps shut.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "options", type: "list", default: ["Day", "Week", "Month", "Year"], description: "Segment labels." },
     { name: "stretch", type: "number", min: 0, max: 1, step: 0.05, default: 0.6, description: "How stretchy the indicator is." },

@@ -4,7 +4,6 @@ export default {
   name: "Checklist Cell",
   category: "components",
   description: "A checklist card whose ticks draw in, labels strike through, finished items glide to the bottom and a progress ring fills toward a celebratory check.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "title", type: "string", default: "Launch checklist", description: "Card heading." },

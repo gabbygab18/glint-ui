@@ -4,7 +4,6 @@ export default {
   name: "Iso Pulse",
   category: "micro-interactions",
   description: "A tiny isometric lattice of cubes or dots that pulses in a diagonal wave while the whole grid sways in 3D. Pure CSS.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 24, max: 160, step: 4, default: 72, description: "Overall size in px." },
     { name: "grid", type: "number", min: 2, max: 4, step: 1, default: 3, description: "Nodes per edge." },

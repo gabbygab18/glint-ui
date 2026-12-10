@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Toggle switch whose thumb widens in anticipation while pressed, stretches and flattens as it travels, then bounces into place.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Airplane mode", description: "Visible label and accessible name." },
     { name: "defaultChecked", type: "boolean", default: false, description: "Initial state when uncontrolled." },

@@ -4,7 +4,6 @@ export default {
   name: "Radio Group",
   category: "primitives",
   description: "Native radio group restyled with a springy dot and ripple, plus a card variant whose selection outline slides between options. Arrow keys just work.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "variant", type: "select", options: ["default", "card"], default: "default", description: "Plain radios or selectable cards." },

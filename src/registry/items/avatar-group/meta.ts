@@ -4,7 +4,6 @@ export default {
   name: "Avatar Group",
   category: "primitives",
   description: "Overlapping avatar stack that fans apart on hover, with name tooltips and a +N overflow chip.",
-  isNew: true,
   props: [
     { name: "people", type: "node", description: "Array of { name, src? }." },
     { name: "max", type: "number", min: 1, max: 8, step: 1, default: 4, description: "Avatars shown before the +N chip." },

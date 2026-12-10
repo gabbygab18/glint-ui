@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A small flash card that lifts off the table and springs over toward the side you tap, with a shadow that shrinks mid-turn. Enter or Space flips it too.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "front", type: "string", default: "What does the “C” in CSS stand for?", description: "Front face content." },
     { name: "back", type: "string", default: "Cascading. Later rules win when specificity ties.", description: "Back face content." },

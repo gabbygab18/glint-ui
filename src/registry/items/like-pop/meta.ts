@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Like button whose heart squashes, pops and bursts into particles while the count rolls up digit by digit.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "defaultLiked", type: "boolean", default: false, description: "Initial liked state when uncontrolled." },
     { name: "count", type: "number", min: 0, max: 100000, step: 1, default: 128, description: "Likes from everyone else; your like adds one." },

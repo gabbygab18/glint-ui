@@ -5,7 +5,6 @@ export default {
   category: "buttons",
   description: "Pull the button back on rubber bands and let go: past the threshold it fires and whips home with overshoot. A normal click works too.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "children", type: "node", description: "Button label." },
     { name: "threshold", type: "number", min: 10, max: 150, step: 5, default: 50, description: "Px the button must be pulled back to fire on release." },

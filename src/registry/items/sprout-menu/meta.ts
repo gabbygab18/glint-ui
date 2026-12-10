@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A trigger that grows curved branches out to its sub-actions, then pulls them back in when it closes.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "radius", type: "number", min: 80, max: 200, step: 5, default: 130, description: "Branch length in px." },
     { name: "spread", type: "number", min: 60, max: 180, step: 5, default: 150, description: "Fan angle in degrees." },

@@ -4,7 +4,6 @@ export default {
   name: "Stagger Button",
   category: "buttons",
   description: "Each letter of the label rolls upward one after another on hover.",
-  isNew: true,
   props: [
     { name: "children", type: "string", default: "Explore the docs", description: "Button label (plain text)." },
     { name: "stagger", type: "number", min: 0, max: 100, step: 5, default: 25, description: "Ms between each letter starting to roll." },

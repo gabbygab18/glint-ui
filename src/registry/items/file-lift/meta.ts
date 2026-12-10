@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A folder whose flap tips open on hover or focus so its files float up and fan out, then settle back in; click pins it open.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Design", description: "Folder name." },
     { name: "files", type: "list", default: ["brief.pdf", "moodboard.png", "logo.svg", "notes.md"], description: "File names (first four are drawn); the badge shows the total." },

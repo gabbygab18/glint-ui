@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "An inline link whose underline draws in from the left and exits to the right, with a springy arrow nudge and a hover or focus preview card for the destination.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "href", type: "string", default: "https://nextjs.org", description: "Destination. http(s) links open in a new tab and show the arrow." },
     { name: "previewTitle", type: "string", default: "Next.js by Vercel", description: "Preview card headline. Omit title and description for no card." },

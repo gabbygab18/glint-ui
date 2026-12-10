@@ -4,7 +4,6 @@ export default {
   name: "Task Widget",
   category: "widgets",
   description: "An iOS-like glass widget with a live clock, weather line and tactile task cards that frost toward the tail of the list.",
-  isNew: true,
   dependencies: ["motion", "lucide-react", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

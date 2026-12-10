@@ -4,7 +4,6 @@ export default {
   name: "Globe Wireframe",
   category: "widgets",
   description: "A rotating wireframe globe of latitude and longitude lines with depth-faded hidden lines and a glowing scan that sweeps pole to pole or across the face. Drag to spin.",
-  isNew: true,
   props: [
     { name: "lineColor", type: "color", default: "#64748b", description: "Grid line color." },
     { name: "accent", type: "color", default: "#22d3ee", description: "Scan highlight and rim color." },

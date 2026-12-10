@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A compact music player. The disc spins while it plays, play/pause morphs between shapes, and you click or drag the waveform to seek (arrow keys work too). Without an audio file it runs a silent timer.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Midnight Lime", description: "Track title." },
     { name: "artist", type: "string", default: "The Glints", description: "Artist line." },

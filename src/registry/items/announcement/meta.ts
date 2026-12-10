@@ -4,7 +4,6 @@ export default {
   name: "Announcement",
   category: "primitives",
   description: "Pill-shaped news link with a highlighted tag, a periodic shine sweep and a chevron that extends into an arrow on hover.",
-  isNew: true,
   props: [
     { name: "children", type: "string", default: "Introducing Motion primitives 2.0", description: "Announcement text." },
     { name: "tag", type: "string", default: "New", description: "Highlighted chip text (empty for none)." },

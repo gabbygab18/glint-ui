@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "An upload zone that wakes up under a dragged file: the dashed edge marches, the icon lifts, and dropped files slide into a list with their own progress bars that finish with a check.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Drop files here", description: "Main line in the zone." },
     { name: "hint", type: "string", default: "or click to browse", description: "Second line in the zone." },

@@ -4,7 +4,6 @@ export default {
   name: "Checkbox",
   category: "primitives",
   description: "Native checkbox restyled with a hand-drawn tick animation, indeterminate dash, label and description.",
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Email me product updates", description: "Clickable label." },
     { name: "description", type: "string", default: "About one email a month. Unsubscribe anytime.", description: "Helper text, linked via aria-describedby." },

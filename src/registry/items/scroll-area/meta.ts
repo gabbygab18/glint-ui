@@ -4,7 +4,6 @@ export default {
   name: "Scroll Area",
   category: "primitives",
   description: "Native scrolling with slim overlay scrollbars that fade in on hover or scroll, draggable thumbs and soft fading edges where there is more to see.",
-  isNew: true,
   props: [
     { name: "type", type: "select", options: ["hover", "scroll", "always"], default: "hover", description: "When the scrollbars are visible." },
     { name: "orientation", type: "select", options: ["vertical", "horizontal", "both"], default: "vertical", description: "Scroll axes." },

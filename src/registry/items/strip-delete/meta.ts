@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Delete a document card and it feeds into a rattling shredder, coming out as strips that scatter and fall, with an undo that drops it back in.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Q3-forecast.pdf", description: "Document name." },
     { name: "subtitle", type: "string", default: "2.4 MB · edited 3h ago", description: "Line under the title." },

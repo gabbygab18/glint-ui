@@ -4,7 +4,6 @@ export default {
   name: "Constellation Loader",
   category: "micro-interactions",
   description: "A loading mark of drifting points that link up whenever they come close, so the mesh keeps rewiring itself. Canvas 2D, pauses offscreen, still frame under reduced motion.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 24, max: 240, step: 4, default: 96, description: "Size in px." },
     { name: "points", type: "number", min: 4, max: 30, step: 1, default: 12, description: "Number of points." },

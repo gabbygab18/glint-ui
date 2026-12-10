@@ -4,7 +4,6 @@ export default {
   name: "Toast",
   category: "primitives",
   description: "Toast system (provider + useToast hook) with variants, actions, in-place updates, a collapsed stack that fans out on hover, swipe to dismiss and a pausable countdown bar.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "placement", type: "select", options: ["top-left", "top-center", "top-right", "bottom-left", "bottom-center", "bottom-right"], default: "bottom-right", description: "Corner or edge of the stack." },

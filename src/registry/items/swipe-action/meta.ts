@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "List row you swipe right to archive or left to delete, with rubber-band resistance, an armed pop past the threshold and a collapse on commit. Arrow keys + Enter work too.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "threshold", type: "number", min: 60, max: 220, step: 5, default: 110, description: "Px the row must travel to commit on release." },
     { name: "actionWidth", type: "number", min: 56, max: 140, step: 4, default: 80, description: "Width of the revealed action when the row rests half open." },

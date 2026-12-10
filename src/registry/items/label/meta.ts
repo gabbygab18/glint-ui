@@ -4,7 +4,6 @@ export default {
   name: "Label",
   category: "primitives",
   description: "Form label with a required asterisk, optional tag and hint text that lights up while its control has focus.",
-  isNew: true,
   props: [
     { name: "children", type: "string", default: "Work email", description: "Label text." },
     { name: "required", type: "boolean", default: false, description: "Show the required marker (also set required on the input)." },

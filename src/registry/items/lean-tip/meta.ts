@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A tooltip that springs out of its trigger with a soft bounce, then drifts and leans after the pointer on a warm glow. Opens on focus, closes on Escape.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "content", type: "string", default: "Add to favorites", description: "Tooltip text (any ReactNode)." },
     { name: "side", type: "select", options: ["top", "bottom"], default: "top", description: "Which side of the trigger." },

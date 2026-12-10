@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A range slider whose thumb drags a glowing wake behind it and squashes when flicked fast. Built on a native range input, so keyboard and forms just work.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Volume", description: "Visible label." },
     { name: "defaultValue", type: "number", min: 0, max: 100, step: 1, default: 40, description: "Starting value (uncontrolled)." },

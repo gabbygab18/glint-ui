@@ -4,7 +4,6 @@ export default {
   name: "Gloss Pill",
   category: "buttons",
   description: "A glossy glass pill with a specular hotspot and rim light that glide after the pointer.",
-  isNew: true,
   props: [
     { name: "children", type: "node", description: "Button label." },
     { name: "tint", type: "color", default: "#ffffff", description: "Color of the specular highlight and edge light." },

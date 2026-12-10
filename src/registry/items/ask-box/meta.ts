@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "AI prompt input that grows with your text, holds springy attachment chips, and morphs its send arrow into a stop button ringed by a spinner while generating.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "placeholder", type: "string", default: "Ask anything…", description: "Placeholder text." },
     { name: "maxRows", type: "number", min: 2, max: 12, step: 1, default: 6, description: "Lines the field grows to before it scrolls." },

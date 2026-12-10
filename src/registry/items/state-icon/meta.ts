@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "One status icon that morphs between idle dot, spinning arc, a ring that closes into a popping check, and a shaking cross.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "status", type: "select", options: ["idle", "loading", "success", "error"], default: "idle", description: "Current state. The demo's Deploy button cycles it." },
     { name: "size", type: "number", min: 16, max: 128, step: 2, default: 48, description: "Diameter in px." },

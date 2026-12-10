@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Stacked toasts that fan out on hover, pause their progress timers while you read, and fling away when swiped sideways.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     {
       name: "position",

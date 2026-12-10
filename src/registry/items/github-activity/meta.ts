@@ -4,7 +4,6 @@ export default {
   name: "GitHub Activity",
   category: "widgets",
   description: "A contribution calendar on a squircle card whose busiest repos stack as avatars and expand into a drawer over the grid.",
-  isNew: true,
   dependencies: ["motion", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

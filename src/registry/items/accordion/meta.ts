@@ -4,7 +4,6 @@ export default {
   name: "Accordion",
   category: "primitives",
   description: "Stacked disclosure sections with smooth auto-height animation, a springy chevron and full arrow/Home/End keyboard support.",
-  isNew: true,
   dependencies: ["lucide-react"],
   props: [
     { name: "type", type: "select", options: ["single", "multiple"], default: "single", description: "Keep one item open, or allow many." },

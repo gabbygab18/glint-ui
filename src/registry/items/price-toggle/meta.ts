@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A monthly / yearly pricing switch: the thumb slides between periods, the saving badge pops, and each digit of the price rolls to its new value, up when it rises and down when it drops.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "monthly", type: "number", min: 1, max: 999, step: 1, default: 24, description: "Price per month, billed monthly." },
     { name: "yearly", type: "number", min: 1, max: 999, step: 1, default: 19, description: "Price per month, billed yearly." },

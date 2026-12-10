@@ -4,7 +4,6 @@ export default {
   name: "Tail Knob",
   category: "micro-interactions",
   description: "A drag-around knob whose indicator trails a glowing comet tail, with a live readout and full arrow-key support.",
-  isNew: true,
   props: [
     { name: "defaultValue", type: "number", min: 0, max: 100, step: 1, default: 40, description: "Initial value when uncontrolled." },
     { name: "min", type: "number", min: -100, max: 0, step: 1, default: 0, description: "Lowest value." },

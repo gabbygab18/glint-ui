@@ -4,7 +4,6 @@ export default {
   name: "Pagination",
   category: "primitives",
   description: "Page controls with fixed-width ellipsis logic, a spring-sliding active pill, and ellipses that turn into skip buttons on hover.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "total", type: "number", min: 1, max: 50, step: 1, default: 20, description: "Number of pages." },

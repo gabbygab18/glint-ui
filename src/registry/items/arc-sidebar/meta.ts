@@ -4,7 +4,6 @@ export default {
   name: "Arc Sidebar",
   category: "widgets",
   description: "A sectioned nav whose active marker arcs between rows, shoves the label aside on landing and crossfades into each section's ink. Works as a static rail or a drawer.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

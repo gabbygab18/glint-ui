@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A voice-note recorder pill that springs open into live waveform bars and a timer, then collapses the take into a playable, sendable waveform. Input is simulated.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "bars", type: "number", min: 12, max: 48, step: 1, default: 28, description: "Waveform bar count." },
     { name: "color", type: "color", default: "#ef4444", description: "Recording accent." },

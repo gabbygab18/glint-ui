@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A lock switch styled as a vault door: the combination dial winds back, spins, and the bolts retract; locking spins it home and slams the bolts shut.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 96, max: 280, step: 8, default: 160, description: "Diameter in px." },
     { name: "defaultLocked", type: "boolean", default: true, description: "Start locked (uncontrolled)." },

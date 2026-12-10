@@ -4,7 +4,6 @@ export default {
   name: "Progress",
   category: "primitives",
   description: "Linear and circular progress with a spring-animated value and counting label, a moving sheen, and indeterminate slide and spin states.",
-  isNew: true,
   dependencies: ["motion"],
   props: [
     { name: "value", type: "number", min: 0, max: 100, step: 1, default: 64, description: "Current value (0 to max). Pass null for indeterminate." },

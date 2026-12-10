@@ -4,7 +4,6 @@ export default {
   name: "Number Ticker",
   category: "widgets",
   description: "An odometer-style number in a squircle window: every digit is a 0-9 strip that rolls to its new value.",
-  isNew: true,
   dependencies: ["motion", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

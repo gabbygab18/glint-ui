@@ -78,12 +78,14 @@ import m_cursor_highlight from "../items/cursor-highlight/meta";
 import m_deck_cycle from "../items/deck-cycle/meta";
 import m_decorated_text from "../items/decorated-text/meta";
 import m_departure_board from "../items/departure-board/meta";
+import m_dial_field from "../items/dial-field/meta";
 import m_dialog from "../items/dialog/meta";
 import m_dot_terrain from "../items/dot-terrain/meta";
 import m_dot_wave from "../items/dot-wave/meta";
 import m_draggable_avatar from "../items/draggable-avatar/meta";
 import m_drawer from "../items/drawer/meta";
 import m_drift_card from "../items/drift-card/meta";
+import m_drill_stack from "../items/drill-stack/meta";
 import m_drip_range from "../items/drip-range/meta";
 import m_droop_field from "../items/droop-field/meta";
 import m_drop_nav from "../items/drop-nav/meta";
@@ -135,6 +137,7 @@ import m_frost_tiles from "../items/frost-tiles/meta";
 import m_github_activity from "../items/github-activity/meta";
 import m_glass_card from "../items/glass-card/meta";
 import m_glass_drift from "../items/glass-drift/meta";
+import m_glide_tip from "../items/glide-tip/meta";
 import m_glint_bot from "../items/glint-bot/meta";
 import m_globe from "../items/globe/meta";
 import m_globe_menu from "../items/globe-menu/meta";
@@ -153,6 +156,7 @@ import m_goo_radio from "../items/goo-radio/meta";
 import m_grain_gradient from "../items/grain-gradient/meta";
 import m_gravity from "../items/gravity/meta";
 import m_grid_background from "../items/grid-background/meta";
+import m_grid_list from "../items/grid-list/meta";
 import m_grow_panels from "../items/grow-panels/meta";
 import m_hairline_coords from "../items/hairline-coords/meta";
 import m_halo_follow from "../items/halo-follow/meta";
@@ -176,6 +180,7 @@ import m_ink_fluid from "../items/ink-fluid/meta";
 import m_inline_edit from "../items/inline-edit/meta";
 import m_input from "../items/input/meta";
 import m_input_otp from "../items/input-otp/meta";
+import m_install_tabs from "../items/install-tabs/meta";
 import m_interactive_input from "../items/interactive-input/meta";
 import m_iphone_mockup from "../items/iphone-mockup/meta";
 import m_iso_pulse from "../items/iso-pulse/meta";
@@ -218,6 +223,7 @@ import m_model_studio from "../items/model-studio/meta";
 import m_modern_loader from "../items/modern-loader/meta";
 import m_mono_spotlight from "../items/mono-spotlight/meta";
 import m_morning_widget from "../items/morning-widget/meta";
+import m_morph_select from "../items/morph-select/meta";
 import m_morph_text from "../items/morph-text/meta";
 import m_morphy_button from "../items/morphy-button/meta";
 import m_mosaic_flip from "../items/mosaic-flip/meta";
@@ -240,6 +246,7 @@ import m_odometer from "../items/odometer/meta";
 import m_oil_film from "../items/oil-film/meta";
 import m_orb_button from "../items/orb-button/meta";
 import m_orbit_steps from "../items/orbit-steps/meta";
+import m_origin_modal from "../items/origin-modal/meta";
 import m_otp_reels from "../items/otp-reels/meta";
 import m_outline_fill from "../items/outline-fill/meta";
 import m_page_transition from "../items/page-transition/meta";
@@ -279,10 +286,12 @@ import m_radio_group from "../items/radio-group/meta";
 import m_rank_shift from "../items/rank-shift/meta";
 import m_reaction_bar from "../items/reaction-bar/meta";
 import m_read_focus from "../items/read-focus/meta";
+import m_read_more from "../items/read-more/meta";
 import m_reasoning_trace from "../items/reasoning-trace/meta";
 import m_reel from "../items/reel/meta";
 import m_refract_panel from "../items/refract-panel/meta";
 import m_reorder_list from "../items/reorder-list/meta";
+import m_reply_tree from "../items/reply-tree/meta";
 import m_reveal_text from "../items/reveal-text/meta";
 import m_ring_pill from "../items/ring-pill/meta";
 import m_ring_switch from "../items/ring-switch/meta";
@@ -318,9 +327,11 @@ import m_signup_form from "../items/signup-form/meta";
 import m_size_shift from "../items/size-shift/meta";
 import m_skeleton_swap from "../items/skeleton-swap/meta";
 import m_slat_light from "../items/slat-light/meta";
+import m_slice_donut from "../items/slice-donut/meta";
 import m_slide_text from "../items/slide-text/meta";
 import m_slider from "../items/slider/meta";
 import m_slingshot from "../items/slingshot/meta";
+import m_slot_picker from "../items/slot-picker/meta";
 import m_smoke_column from "../items/smoke-column/meta";
 import m_snap_crop from "../items/snap-crop/meta";
 import m_snap_slides from "../items/snap-slides/meta";
@@ -393,6 +404,7 @@ import m_tooltip from "../items/tooltip/meta";
 import m_torch_card from "../items/torch-card/meta";
 import m_track_player from "../items/track-player/meta";
 import m_trail_range from "../items/trail-range/meta";
+import m_trend_scrub from "../items/trend-scrub/meta";
 import m_twine from "../items/twine/meta";
 import m_twinkle_card from "../items/twinkle-card/meta";
 import m_typewriter from "../items/typewriter/meta";
@@ -494,12 +506,14 @@ export const registry: RegistryEntry[] = [
   { slug: "deck-cycle", ...m_deck_cycle },
   { slug: "decorated-text", ...m_decorated_text },
   { slug: "departure-board", ...m_departure_board },
+  { slug: "dial-field", ...m_dial_field },
   { slug: "dialog", ...m_dialog },
   { slug: "dot-terrain", ...m_dot_terrain },
   { slug: "dot-wave", ...m_dot_wave },
   { slug: "draggable-avatar", ...m_draggable_avatar },
   { slug: "drawer", ...m_drawer },
   { slug: "drift-card", ...m_drift_card },
+  { slug: "drill-stack", ...m_drill_stack },
   { slug: "drip-range", ...m_drip_range },
   { slug: "droop-field", ...m_droop_field },
   { slug: "drop-nav", ...m_drop_nav },
@@ -551,6 +565,7 @@ export const registry: RegistryEntry[] = [
   { slug: "github-activity", ...m_github_activity },
   { slug: "glass-card", ...m_glass_card },
   { slug: "glass-drift", ...m_glass_drift },
+  { slug: "glide-tip", ...m_glide_tip },
   { slug: "glint-bot", ...m_glint_bot },
   { slug: "globe", ...m_globe },
   { slug: "globe-menu", ...m_globe_menu },
@@ -569,6 +584,7 @@ export const registry: RegistryEntry[] = [
   { slug: "grain-gradient", ...m_grain_gradient },
   { slug: "gravity", ...m_gravity },
   { slug: "grid-background", ...m_grid_background },
+  { slug: "grid-list", ...m_grid_list },
   { slug: "grow-panels", ...m_grow_panels },
   { slug: "hairline-coords", ...m_hairline_coords },
   { slug: "halo-follow", ...m_halo_follow },
@@ -592,6 +608,7 @@ export const registry: RegistryEntry[] = [
   { slug: "inline-edit", ...m_inline_edit },
   { slug: "input", ...m_input },
   { slug: "input-otp", ...m_input_otp },
+  { slug: "install-tabs", ...m_install_tabs },
   { slug: "interactive-input", ...m_interactive_input },
   { slug: "iphone-mockup", ...m_iphone_mockup },
   { slug: "iso-pulse", ...m_iso_pulse },
@@ -634,6 +651,7 @@ export const registry: RegistryEntry[] = [
   { slug: "modern-loader", ...m_modern_loader },
   { slug: "mono-spotlight", ...m_mono_spotlight },
   { slug: "morning-widget", ...m_morning_widget },
+  { slug: "morph-select", ...m_morph_select },
   { slug: "morph-text", ...m_morph_text },
   { slug: "morphy-button", ...m_morphy_button },
   { slug: "mosaic-flip", ...m_mosaic_flip },
@@ -656,6 +674,7 @@ export const registry: RegistryEntry[] = [
   { slug: "oil-film", ...m_oil_film },
   { slug: "orb-button", ...m_orb_button },
   { slug: "orbit-steps", ...m_orbit_steps },
+  { slug: "origin-modal", ...m_origin_modal },
   { slug: "otp-reels", ...m_otp_reels },
   { slug: "outline-fill", ...m_outline_fill },
   { slug: "page-transition", ...m_page_transition },
@@ -695,10 +714,12 @@ export const registry: RegistryEntry[] = [
   { slug: "rank-shift", ...m_rank_shift },
   { slug: "reaction-bar", ...m_reaction_bar },
   { slug: "read-focus", ...m_read_focus },
+  { slug: "read-more", ...m_read_more },
   { slug: "reasoning-trace", ...m_reasoning_trace },
   { slug: "reel", ...m_reel },
   { slug: "refract-panel", ...m_refract_panel },
   { slug: "reorder-list", ...m_reorder_list },
+  { slug: "reply-tree", ...m_reply_tree },
   { slug: "reveal-text", ...m_reveal_text },
   { slug: "ring-pill", ...m_ring_pill },
   { slug: "ring-switch", ...m_ring_switch },
@@ -734,9 +755,11 @@ export const registry: RegistryEntry[] = [
   { slug: "size-shift", ...m_size_shift },
   { slug: "skeleton-swap", ...m_skeleton_swap },
   { slug: "slat-light", ...m_slat_light },
+  { slug: "slice-donut", ...m_slice_donut },
   { slug: "slide-text", ...m_slide_text },
   { slug: "slider", ...m_slider },
   { slug: "slingshot", ...m_slingshot },
+  { slug: "slot-picker", ...m_slot_picker },
   { slug: "smoke-column", ...m_smoke_column },
   { slug: "snap-crop", ...m_snap_crop },
   { slug: "snap-slides", ...m_snap_slides },
@@ -809,6 +832,7 @@ export const registry: RegistryEntry[] = [
   { slug: "torch-card", ...m_torch_card },
   { slug: "track-player", ...m_track_player },
   { slug: "trail-range", ...m_trail_range },
+  { slug: "trend-scrub", ...m_trend_scrub },
   { slug: "twine", ...m_twine },
   { slug: "twinkle-card", ...m_twinkle_card },
   { slug: "typewriter", ...m_typewriter },

@@ -4,7 +4,6 @@ export default {
   name: "Kbd",
   category: "primitives",
   description: "Keyboard keys drawn as 3D keycaps that physically sink when the matching key is pressed, plus a group for shortcuts.",
-  isNew: true,
   props: [
     { name: "size", type: "select", options: ["sm", "md", "lg"], default: "md", description: "Keycap size." },
     { name: "listen", type: "boolean", default: true, description: "Animate a press when the matching physical key goes down." },

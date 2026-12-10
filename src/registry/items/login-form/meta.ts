@@ -4,7 +4,6 @@ export default {
   name: "Login Form",
   category: "components",
   description: "A polished sign-in card with social buttons, password reveal, remember me, animated inline validation, a shake on error and a loading-to-success flow.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "title", type: "string", default: "Welcome back", description: "Card heading." },

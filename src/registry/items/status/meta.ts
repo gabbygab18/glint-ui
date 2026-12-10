@@ -4,7 +4,6 @@ export default {
   name: "Status",
   category: "primitives",
   description: "Presence indicator (online, away, busy, offline): a colored dot with rippling rings, an optional tinted pill and a soft crossfade when the status changes.",
-  isNew: true,
   props: [
     { name: "status", type: "select", options: ["online", "away", "busy", "offline"], default: "online", description: "Presence state." },
     { name: "variant", type: "select", options: ["pill", "plain"], default: "pill", description: "Tinted capsule or dot + text." },

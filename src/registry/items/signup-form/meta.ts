@@ -4,7 +4,6 @@ export default {
   name: "Signup Form",
   category: "components",
   description: "A sign-up card with a live, animated password-strength meter and rule checklist, terms consent, inline validation and a celebratory success state.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "title", type: "string", default: "Create your account", description: "Card heading." },

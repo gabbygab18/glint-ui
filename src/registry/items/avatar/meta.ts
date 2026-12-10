@@ -4,7 +4,6 @@ export default {
   name: "Avatar",
   category: "primitives",
   description: "Profile picture that fades in once loaded, falls back to colorful initials, and shows an optional presence dot.",
-  isNew: true,
   props: [
     { name: "src", type: "string", description: "Image URL. Falls back to initials while loading or on error." },
     { name: "name", type: "string", description: "Person's name: accessible label and initials." },

@@ -5,7 +5,6 @@ export default {
   category: "buttons",
   description: "A pill that morphs into a spinning circle while loading, then pops a drawn check on success.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "children", type: "node", description: "Button label." },
     { name: "status", type: "select", options: ["idle", "loading", "success"], default: "idle", description: "Visual state. The demo cycles it on click." },

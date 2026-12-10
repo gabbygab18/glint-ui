@@ -4,7 +4,6 @@ export default {
   name: "Lamp Hero",
   category: "components",
   description: "Hero section lit by a glowing light tube whose cone swings open and the heading rises into the light when it scrolls into view.",
-  isNew: true,
   props: [
     { name: "color", type: "color", default: "#5eead4", description: "Light color." },
     { name: "spread", type: "number", min: 10, max: 60, step: 1, default: 32, description: "Half-angle of the open light cone, in degrees." },

@@ -4,7 +4,6 @@ export default {
   name: "Calendar",
   category: "primitives",
   description: "Dependency-free date picker grid with single or range selection, springy month slides, range preview on hover and full keyboard navigation.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "mode", type: "select", options: ["single", "range"], default: "single", description: "Pick one day or a from/to range." },

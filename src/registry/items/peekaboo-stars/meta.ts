@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Star rating with a little character that peeks over the card, rising and grinning wider the higher you hover. Arrow keys, Home/End and digits work too.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "defaultValue", type: "number", min: 0, max: 5, step: 1, default: 0, description: "Initial rating when uncontrolled." },
     { name: "max", type: "number", min: 3, max: 10, step: 1, default: 5, description: "Number of stars." },

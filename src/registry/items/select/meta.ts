@@ -4,7 +4,6 @@ export default {
   name: "Select",
   category: "primitives",
   description: "Custom listbox select in the native top layer: grouped options with icons, a gliding highlight, drawn check marks, typeahead, full keyboard support and a real form value.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "placeholder", type: "string", default: "Select an option", description: "Shown when nothing is selected." },

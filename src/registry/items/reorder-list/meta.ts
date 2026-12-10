@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A list you drag into a new order by its handles: the picked-up row lifts with a shadow while the others spring aside. Handles also move rows with the arrow keys, announced to screen readers.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Reorderable list", description: "Accessible name of the list." },
     { name: "items", type: "node", description: "Controlled order: { id, label, description?, leading? }[]." },

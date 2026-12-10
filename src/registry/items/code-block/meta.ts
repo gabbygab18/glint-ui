@@ -4,7 +4,6 @@ export default {
   name: "Code Block",
   category: "primitives",
   description: "Code display with a filename tab, line numbers, highlighted lines that sweep in, lightweight built-in token coloring and a copy button that springs into a check.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "filename", type: "string", default: "counter.tsx", description: "Tab label in the header." },

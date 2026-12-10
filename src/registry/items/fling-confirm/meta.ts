@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Slide-to-confirm track: the knob stretches as you fling it, commits past the threshold with a popping check, and springs home with a wobble if you let go early.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Slide to confirm", description: "Track label." },
     { name: "confirmedLabel", type: "string", default: "Confirmed", description: "Label after committing." },

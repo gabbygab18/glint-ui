@@ -4,7 +4,6 @@ export default {
   name: "Sheet",
   category: "primitives",
   description: "Side panel on the native <dialog> that slides in from any edge with a springy ease, staggers its content in, blurs the backdrop and returns focus on close.",
-  isNew: true,
   dependencies: ["lucide-react"],
   props: [
     { name: "side", type: "select", options: ["right", "left", "top", "bottom"], default: "right", description: "Edge the sheet slides in from (SheetContent prop)." },

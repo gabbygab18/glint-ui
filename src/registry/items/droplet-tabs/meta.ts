@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A segmented control whose highlight stretches like a drop of liquid as it glides to the new option, then snaps tight. Arrow keys move it.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "options", type: "list", default: ["Day", "Week", "Month", "Year"], description: "Option labels (also the values)." },
     { name: "stretch", type: "number", min: 0, max: 1, step: 0.05, default: 0.6, description: "How much the highlight stretches while travelling." },

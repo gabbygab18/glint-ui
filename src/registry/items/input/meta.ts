@@ -4,7 +4,6 @@ export default {
   name: "Input",
   category: "primitives",
   description: "Text input with icon slots, three sizes, a focus line that sweeps out from the center and an error state that shakes and slides in its message.",
-  isNew: true,
   props: [
     { name: "placeholder", type: "string", default: "Search components...", description: "Placeholder text. All native input props are forwarded." },
     { name: "size", type: "select", options: ["sm", "md", "lg"], default: "md", description: "Height, padding and text size." },

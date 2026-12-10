@@ -5,7 +5,6 @@ export default {
   category: "widgets",
   description:
     "A retro robot with a lit CSS-3D visor head that turns toward your cursor, spinning reel eyes and jointed arms. It blinks, smiles when booped, blushes when petted and gets dizzy if you poke it too much.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 120, max: 420, step: 10, default: 280, description: "Overall size in px." },
     { name: "color", type: "color", default: "#b5e61d", description: "Head color. Lighting is computed, so any color shades correctly." },

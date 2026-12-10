@@ -4,7 +4,6 @@ export default {
   name: "Input OTP",
   category: "primitives",
   description: "One-time-code field: slots that pop each digit in, a blinking caret, paste and SMS autofill, a wave on completion and a shake on error.",
-  isNew: true,
   props: [
     { name: "length", type: "number", min: 4, max: 8, step: 1, default: 6, description: "Number of slots." },
     { name: "groupSize", type: "number", min: 0, max: 4, step: 1, default: 3, description: "Separator after every N slots (0 = none)." },

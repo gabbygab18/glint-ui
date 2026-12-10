@@ -4,7 +4,6 @@ export default {
   name: "Dropdown Menu",
   category: "primitives",
   description: "Menu button on the native Popover API with a highlight that glides between items, shortcuts, checkbox and radio items, submenus, typeahead and full keyboard support.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "side", type: "select", options: ["bottom", "top", "right", "left"], default: "bottom", description: "Content: preferred side (flips when there is no room)." },

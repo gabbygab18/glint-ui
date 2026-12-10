@@ -4,7 +4,6 @@ export default {
   name: "Alert Dialog",
   category: "primitives",
   description: "Confirmation modal on the native <dialog> with a springy scale-in, focus starting on Cancel, async confirm with spinner and destructive styling.",
-  isNew: true,
   dependencies: ["lucide-react"],
   props: [
     { name: "title", type: "string", default: "Delete this project?", description: "Dialog heading." },

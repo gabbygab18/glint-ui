@@ -5,7 +5,6 @@ export default {
   category: "widgets",
   description: "A spin-to-win wheel that turns several rotations and eases out so the winning slice stops under the pointer, landing a little off center like a real wheel. The result is announced.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 180, max: 420, step: 10, default: 300, description: "Diameter in px." },
     { name: "duration", type: "number", min: 1, max: 8, step: 0.2, default: 4.2, description: "Spin length in seconds." },

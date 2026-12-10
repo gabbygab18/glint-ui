@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A playful yes/no prompt whose No button springs away from the cursor, leaning into each hop, until it gets tired. Keyboard users can always press it.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "question", type: "string", default: "Deploy on a Friday afternoon?", description: "The question above the buttons." },
     { name: "yesLabel", type: "string", default: "Yes", description: "Yes button label." },

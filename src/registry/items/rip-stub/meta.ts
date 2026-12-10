@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "An event ticket whose perforated stub you pull against rubber-band tension until it rips free and tumbles away, stamping a confirmation onto the ticket.",
   dependencies: ["motion", "lucide-react"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Neon Nights", description: "Event name." },
     { name: "subtitle", type: "string", default: "Warehouse 9 · Live set", description: "Venue line." },

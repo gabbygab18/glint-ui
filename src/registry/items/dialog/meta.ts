@@ -4,7 +4,6 @@ export default {
   name: "Dialog",
   category: "primitives",
   description: "Modal built on the native <dialog>: blurred backdrop, spring scale-in and fade-out, Escape to close and focus returned to the trigger.",
-  isNew: true,
   dependencies: ["lucide-react"],
   props: [
     { name: "defaultOpen", type: "boolean", default: false, control: false, description: "Initial open state when uncontrolled." },

@@ -4,7 +4,6 @@ export default {
   "name": "Signal Glitch",
   "category": "text-animations",
   "description": "RGB-split slices jitter across the text like a broken signal.",
-  "isNew": true,
   "props": [
     {
       "name": "text",

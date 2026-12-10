@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A notification switch whose bell swings and rings when enabled, and gets a drawn slash when muted.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Notifications", description: "Visible label and accessible name." },
     { name: "color", type: "color", default: "#f59e0b", description: "Track and bell color when enabled." },

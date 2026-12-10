@@ -4,7 +4,6 @@ export default {
   name: "Duration Picker",
   category: "widgets",
   description: "Hours, minutes and a save button fused into one bar that pulls apart on a liquid thread while you edit.",
-  isNew: true,
   dependencies: ["motion", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

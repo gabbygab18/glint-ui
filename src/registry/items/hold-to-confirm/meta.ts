@@ -4,7 +4,6 @@ export default {
   "name": "Hold To Confirm",
   "category": "buttons",
   "description": "Destructive action guard: press and hold until the bar fills. Works with Space and Enter.",
-  "isNew": true,
   "props": [
     {
       "name": "duration",

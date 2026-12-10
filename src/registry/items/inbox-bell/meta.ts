@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A notification bell whose unread badge pops and whose bell rings when new items arrive. It opens an inbox where you can mark items read one by one or all at once. Esc and outside clicks close it.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "defaultOpen", type: "boolean", default: true, description: "Start with the inbox open." },
     { name: "align", type: "select", options: ["right", "left"], default: "right", description: "Which edge the panel lines up with." },

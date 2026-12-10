@@ -4,7 +4,6 @@ export default {
   "name": "Squares Grid",
   "category": "backgrounds",
   "description": "An endlessly scrolling grid; the square under the cursor fills in.",
-  "isNew": true,
   "props": [
     {
       "name": "squareSize",

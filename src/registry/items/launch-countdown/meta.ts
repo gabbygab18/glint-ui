@@ -5,7 +5,6 @@ export default {
   category: "widgets",
   description: "A countdown to a date in day, hour, minute and second tiles whose digits roll as they change. Server-safe: it starts ticking in the browser, then shows a done message at zero.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "doneText", type: "string", default: "We're live!", description: "Shown at zero." },
     { name: "target", type: "node", description: "Date, timestamp in ms, or date string." },

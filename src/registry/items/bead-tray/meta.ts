@@ -4,7 +4,6 @@ export default {
   name: "Bead Tray",
   category: "widgets",
   description: "A segmented tray where the active item pulls out on a liquid metaball thread and drops a bead when it snaps.",
-  isNew: true,
   dependencies: ["motion", "figma-squircle", "react-use-measure"],
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [

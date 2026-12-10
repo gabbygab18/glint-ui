@@ -4,7 +4,6 @@ export default {
   name: "Modern Loader",
   category: "micro-interactions",
   description: "A gradient comet arc orbits with a glowing head while the ring breathes between circle and squircle, around a counter-spinning inner arc and a morphing core.",
-  isNew: true,
   props: [
     { name: "size", type: "number", min: 24, max: 240, step: 4, default: 96, description: "Px." },
     { name: "colors", type: "list", default: ["#22d3ee", "#a855f7", "#f43f5e"], description: "Arc gradient stops, tail to head." },

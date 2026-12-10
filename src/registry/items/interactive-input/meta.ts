@@ -4,7 +4,6 @@ export default {
   name: "Interactive Input",
   category: "components",
   description: "A text field with a floating label, a focus ring that blooms out of the border, a spring-in clear button, a character-count ring and a shake on error.",
-  isNew: true,
   dependencies: ["motion", "lucide-react"],
   props: [
     { name: "label", type: "string", default: "Username", description: "Floating label." },

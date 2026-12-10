@@ -4,7 +4,6 @@ export default {
   name: "Matrix Orb",
   category: "widgets",
   description: "A liquid metaball orb for voice or AI status: it breathes when idle, ripples when listening and churns off droplets when thinking.",
-  isNew: true,
   credit: { label: "Calamansi UI", url: "https://github.com/fujiDevv/calamansi-ui", license: "MIT" },
   props: [
     { name: "variant", type: "select", options: ["calamansi", "white", "slate", "citrus"], default: "calamansi", description: "Body ink." },

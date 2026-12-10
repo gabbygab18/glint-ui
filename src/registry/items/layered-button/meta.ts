@@ -4,7 +4,6 @@ export default {
   name: "Layered Button",
   category: "buttons",
   description: "A 3D keycap of stacked offset layers that spread on hover and compress on press.",
-  isNew: true,
   props: [
     { name: "children", type: "node", description: "Button label." },
     { name: "layers", type: "number", min: 1, max: 6, step: 1, default: 3, description: "Number of layers stacked under the face." },

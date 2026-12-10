@@ -4,7 +4,6 @@ export default {
   name: "Tank Gauge",
   category: "micro-interactions",
   description: "Round liquid gauge whose level springs to each new value and sloshes side to side before settling, with the readout inverting where the liquid covers it. Drag or key it to set the level.",
-  isNew: true,
   props: [
     { name: "defaultValue", type: "number", min: 0, max: 100, step: 1, default: 62, description: "Initial level when uncontrolled." },
     { name: "color", type: "color", default: "#38bdf8", description: "Liquid color." },

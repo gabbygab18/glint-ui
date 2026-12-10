@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Design-tool number field: drag sideways to scrub the value over a sliding tick ruler, Shift for coarse, Alt for fine, and it stretches like rubber at the limits. Click to type, arrows to step.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Opacity", description: "Field label." },
     { name: "unit", type: "string", default: "%", description: "Suffix after the number." },

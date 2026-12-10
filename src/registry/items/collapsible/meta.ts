@@ -4,7 +4,6 @@ export default {
   name: "Collapsible",
   category: "primitives",
   description: "Show-more region whose height, opacity and blur ease open smoothly, controlled or uncontrolled.",
-  isNew: true,
   props: [
     { name: "defaultOpen", type: "boolean", default: false, description: "Initial open state when uncontrolled." },
     { name: "disabled", type: "boolean", default: false, description: "Disable the trigger." },
