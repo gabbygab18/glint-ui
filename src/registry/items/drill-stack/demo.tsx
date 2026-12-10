@@ -1,16 +1,26 @@
 "use client";
 
 import { Bell, Lock, Monitor, Moon, Sun, Type, Wifi } from "lucide-react";
+import { motion } from "motion/react";
 import { useState } from "react";
+import { cn } from "@/lib/utils";
 import { DrillStack, type DrillPage } from "./drill-stack";
 
 function Toggle({ label, on: start = false }: { label: string; on?: boolean }) {
   const [on, setOn] = useState(start);
   return (
-    <label className="flex items-center justify-between rounded-2xl bg-muted/50 px-3.5 py-3 text-sm font-medium">
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      onClick={() => setOn(!on)}
+      className="flex w-full items-center justify-between rounded-2xl bg-muted/50 px-3.5 py-3 text-left text-sm font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+    >
       {label}
-      <input type="checkbox" checked={on} onChange={(e) => setOn(e.target.checked)} className="size-4 accent-[var(--primary)]" />
-    </label>
+      <span className={cn("flex h-6 w-10 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200", on ? "justify-end bg-primary" : "justify-start bg-foreground/20")}>
+        <motion.span layout transition={{ type: "spring", bounce: 0.25, duration: 0.35 }} className="size-5 rounded-full bg-white shadow-sm" />
+      </span>
+    </button>
   );
 }
 
