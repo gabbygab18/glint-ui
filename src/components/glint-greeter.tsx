@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { GlintBot } from "@/registry/items/glint-bot/glint-bot";
 
 const SCRIPTS = [
@@ -42,6 +42,8 @@ export function GlintGreeter({ count }: { count: number }) {
     window.addEventListener("resize", fit);
     return () => window.removeEventListener("resize", fit);
   }, []);
+  // Same element while the bubble text changes, so the big SVG isn't re-rendered every line.
+  const bot = useMemo(() => <GlintBot size={SIZE} wave label="Glint, waving hello" />, [SIZE]);
   const script = SCRIPTS[round % SCRIPTS.length].map((l) => l.replace("all of them", `all ${count}`));
 
   useEffect(() => {
@@ -104,7 +106,7 @@ export function GlintGreeter({ count }: { count: number }) {
                 />
               ))}
             </svg>
-            <GlintBot size={SIZE} wave label="Glint, waving hello" />
+            {bot}
           </motion.div>
         )}
       </AnimatePresence>

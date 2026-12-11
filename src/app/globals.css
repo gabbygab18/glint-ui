@@ -210,37 +210,19 @@
   }
 }
 
-/* Route changes (see components/page-swap.tsx): the old page fades and blurs out quickly,
-   the new one rises in a beat later. Clicks pass through while it runs. */
-::view-transition {
-  pointer-events: none;
+/* Route changes (see components/page-swap.tsx): the new page fades in. Opacity only, on the
+   compositor, so it costs nothing on the main thread and fixed children don't move. */
+.page-fade {
+  animation: 160ms ease-out page-fade;
 }
-::view-transition-old(.page-exit) {
-  animation: 160ms ease-in both page-out;
-}
-::view-transition-new(.page-enter) {
-  animation: 300ms cubic-bezier(0.2, 0.8, 0.2, 1) 60ms both page-in;
-}
-@keyframes page-out {
-  to {
-    opacity: 0;
-    filter: blur(4px);
-    translate: 0 -6px;
-  }
-}
-@keyframes page-in {
+@keyframes page-fade {
   from {
     opacity: 0;
-    filter: blur(4px);
-    translate: 0 10px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(*),
-  ::view-transition-new(*),
-  ::view-transition-group(*) {
-    animation-duration: 0s !important;
-    animation-delay: 0s !important;
+  .page-fade {
+    animation: none;
   }
 }
 

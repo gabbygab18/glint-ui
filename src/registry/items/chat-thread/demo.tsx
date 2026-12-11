@@ -5,7 +5,7 @@ import { ChatThread, type ChatMessage } from "./chat-thread";
 
 const MESSAGES: ChatMessage[] = [
   { from: "them", text: "Hey! Did the new release go out?" },
-  { from: "me", text: "Just shipped it 🚀" },
+  { from: "me", text: "Just shipped it!" },
   { from: "them", text: "Nice. The skeleton loaders feel so much smoother now." },
   { from: "me", text: "Right? And thumbnails are a quarter of the size." },
   { from: "them", text: "Okay, I'm installing the passcode pad for our app tonight." },

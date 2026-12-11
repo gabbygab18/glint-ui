@@ -28,9 +28,15 @@ const metas =
 const demos =
   header +
   `"use client";\n\nimport { lazy, type ComponentType } from "react";\n\n` +
-  `export const demos: Record<string, ComponentType<Record<string, unknown>>> = {\n` +
-  slugs.map((s) => `  "${s}": lazy(() => import("../items/${s}/demo")),`).join("\n") +
-  `\n};\n`;
+  `type Loader = () => Promise<{ default: ComponentType<Record<string, unknown>> }>;\n\n` +
+  `const loaders: Record<string, Loader> = {\n` +
+  slugs.map((s) => `  "${s}": () => import("../items/${s}/demo"),`).join("\n") +
+  `\n};\n\n` +
+  `export const demos: Record<string, ComponentType<Record<string, unknown>>> = Object.fromEntries(\n` +
+  `  Object.entries(loaders).map(([slug, load]) => [slug, lazy(load)]),\n` +
+  `);\n\n` +
+  `/** Starts downloading a demo's code early (e.g. on link hover) so opening it doesn't wait. */\n` +
+  `export const preloadDemo = (slug: string) => void loaders[slug]?.().catch(() => {});\n`;
 
 const write = (file, content) => {
   const tmp = `${file}.${process.pid}.tmp`;

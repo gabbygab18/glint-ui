@@ -14,7 +14,7 @@ export default {
     { name: "maxItems", type: "number", min: 5, max: 200, step: 5, default: 60, description: "Most glyphs alive at once." },
     { name: "children", type: "node", description: "Content the trail plays over." },
   ],
-  usage: `<GlyphSpill items={["🍋", "✨"]} className="h-96">
+  usage: `<GlyphSpill items={["✦", "★"]} className="h-96">
   <h2>Leave a trail</h2>
 </GlyphSpill>`,
 } satisfies Meta;

@@ -353,6 +353,7 @@ export function SignupForm({
 
               <div>
                 <label className="flex cursor-pointer items-start gap-2.5 text-sm text-muted-foreground select-none">
+                  <span className="relative mt-0.5 grid size-4 shrink-0 place-items-center">
                   <input
                     type="checkbox"
                     checked={v.terms}
@@ -360,8 +361,12 @@ export function SignupForm({
                     onBlur={blur("terms")}
                     aria-invalid={!!show("terms")}
                     aria-describedby={show("terms") ? `${id}-te` : undefined}
-                    className="mt-0.5 size-4 shrink-0 cursor-pointer accent-primary outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+                    className="peer absolute inset-0 m-0 cursor-pointer appearance-none rounded-[5px] border border-input bg-background outline-none transition-colors duration-200 checked:border-primary checked:bg-primary focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-[invalid=true]:border-destructive"
                   />
+                  <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none relative size-3 scale-50 text-primary-foreground opacity-0 transition-[opacity,scale] duration-200 peer-checked:scale-100 peer-checked:opacity-100">
+                    <path d="M4.5 12.5l5 5L19.5 7" />
+                  </svg>
+                  </span>
                   <span>{terms}</span>
                 </label>
                 <FieldError id={`${id}-te`}>{show("terms")}</FieldError>

@@ -7,6 +7,7 @@ import { CATEGORIES, type Category, type LiteEntry } from "@/registry/types";
 import { useStats } from "@/lib/stats";
 import { Search as SearchIcon } from "@/components/site-icons";
 import { Thumb } from "@/components/thumb";
+import { preloadDemo } from "@/registry/generated/demos";
 import { Badge } from "@/registry/items/badge/badge";
 import { Button } from "@/registry/items/button/button";
 import { Input } from "@/registry/items/input/input";
@@ -183,6 +184,8 @@ function Card({ entry: e, priority = false }: { entry: LiteEntry; priority?: boo
   return (
     <Link
       href={`/components/${e.slug}`}
+      onPointerEnter={() => preloadDemo(e.slug)}
+      onFocus={() => preloadDemo(e.slug)}
       className="clay group block overflow-hidden rounded-[2rem] bg-card transition-transform hover:-translate-y-1"
     >
       <div className="relative aspect-[16/10] overflow-hidden bg-[oklch(0.12_0.004_110)]">

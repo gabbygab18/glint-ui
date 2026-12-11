@@ -1,7 +1,33 @@
 "use client";
 
 import { Bell, KeyRound, User } from "lucide-react";
+import { useState } from "react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./tabs";
+
+function Switch({ on, onChange, label }: { on: boolean; onChange: (on: boolean) => void; label: string }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      aria-label={label}
+      onClick={() => onChange(!on)}
+      className={`flex h-5 w-9 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${on ? "bg-primary" : "bg-foreground/20"}`}
+    >
+      <span className={`size-4 rounded-full bg-white shadow-sm transition-transform duration-200 ${on ? "translate-x-4" : "translate-x-0"}`} />
+    </button>
+  );
+}
+
+function Setting({ label, start }: { label: string; start: boolean }) {
+  const [on, setOn] = useState(start);
+  return (
+    <div className="flex items-center justify-between rounded-lg border border-border px-3 py-2.5 text-sm text-foreground">
+      {label}
+      <Switch on={on} onChange={setOn} label={label} />
+    </div>
+  );
+}
 
 const field =
   "h-9 w-full rounded-lg border border-input bg-background px-3 text-sm text-foreground outline-none transition-shadow focus-visible:ring-2 focus-visible:ring-ring/60";
@@ -45,10 +71,7 @@ export default function Demo(p: Record<string, unknown>) {
         </TabsContent>
         <TabsContent value="alerts" className="grid gap-2">
           {["Mentions", "Direct messages", "Weekly digest"].map((l, i) => (
-            <label key={l} className="flex items-center justify-between rounded-lg border border-border px-3 py-2.5 text-sm text-foreground">
-              {l}
-              <input type="checkbox" defaultChecked={i < 2} className="size-4 accent-primary" />
-            </label>
+            <Setting key={l} label={l} start={i < 2} />
           ))}
         </TabsContent>
       </Tabs>

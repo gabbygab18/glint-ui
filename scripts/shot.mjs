@@ -97,6 +97,8 @@ if (process.env.SLOW) {
   await send("Network.enable");
   await send("Network.emulateNetworkConditions", { offline: false, latency: 400, downloadThroughput: 50_000, uploadThroughput: 20_000 });
 }
+// CPU=4 slows the CPU down 4x, to feel what a mid-range laptop or phone sees.
+if (process.env.CPU) await send("Emulation.setCPUThrottlingRate", { rate: +process.env.CPU });
 // INIT_JS="<code>" runs before any page script (e.g. to stub fetch with sample data).
 if (process.env.INIT_JS) await send("Page.addScriptToEvaluateOnNewDocument", { source: process.env.INIT_JS });
 // NOJS=1 loads the page with JavaScript off, to see what the server HTML alone costs.

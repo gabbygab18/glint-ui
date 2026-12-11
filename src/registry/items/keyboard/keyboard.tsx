@@ -62,7 +62,7 @@ const ROWS: KeyDef[][] = [
 ];
 
 const ALL = new Map(ROWS.flat().map((d) => [d.code, d]));
-for (const [code, label] of [["ArrowLeft", "◀"], ["ArrowRight", "▶"], ["ArrowUp", "▲"], ["ArrowDown", "▼"]])
+for (const [code, label] of [["ArrowLeft", "◄"], ["ArrowRight", "►"], ["ArrowUp", "▲"], ["ArrowDown", "▼"]])
   ALL.set(code, { code, label });
 
 export interface KeyboardProps {

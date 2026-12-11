@@ -4,7 +4,7 @@ import { Camera, Flashlight, Lock } from "lucide-react";
 import { IphoneMockup } from "./iphone-mockup";
 
 const notes = [
-  { app: "Messages", when: "now", title: "Maya", body: "Landing at 6:20, dinner still on? 🍜", tint: "bg-emerald-500" },
+  { app: "Messages", when: "now", title: "Maya", body: "Landing at 6:20, dinner still on?", tint: "bg-emerald-500" },
   { app: "Calendar", when: "9m ago", title: "Design review", body: "10:30 – 11:00 · Studio B", tint: "bg-rose-500" },
 ];
 

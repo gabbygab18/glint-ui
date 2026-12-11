@@ -17,33 +17,41 @@ export function PreviewSkeleton() {
   );
 }
 
+// Set after the first preview hydrates. Later previews come from client-side navigation, which
+// renders them in the browser from the start, so they have no half-built server frame to hide.
+let hydrated = false;
+
 /**
  * Covers the stage with the skeleton until the demo is live in the browser. The server already
  * renders a demo's static parts, but canvases, WebGL and motion only start after hydration, so
  * without this the stage shows a half-built frame first. Fades out a few frames after mount.
  */
 export function PreviewCover() {
-  const [state, setState] = useState<"cover" | "fading" | "gone">("cover");
+  const [state, setState] = useState<"cover" | "fading" | "gone">(() => (hydrated ? "gone" : "cover"));
 
   useEffect(() => {
+    hydrated = true;
+    if (state === "gone") return;
     // Two frames lets the demo's own effects paint before the cover lifts.
     let r2 = 0;
     const r1 = requestAnimationFrame(() => {
       r2 = requestAnimationFrame(() => setState("fading"));
     });
-    const t = window.setTimeout(() => setState("gone"), 600);
+    const t = window.setTimeout(() => setState("gone"), 350);
     return () => {
       cancelAnimationFrame(r1);
       cancelAnimationFrame(r2);
       window.clearTimeout(t);
     };
+    // Runs once on mount; the state check only skips the cover when it was never shown.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (state === "gone") return null;
   return (
     <div
       aria-hidden={state === "fading"}
-      className={`absolute inset-0 z-10 grid place-items-center bg-[oklch(0.13_0.004_110)] transition-opacity duration-500 motion-reduce:transition-none ${
+      className={`absolute inset-0 z-10 grid place-items-center bg-[oklch(0.13_0.004_110)] transition-opacity duration-300 motion-reduce:transition-none ${
         state === "fading" ? "pointer-events-none opacity-0" : "opacity-100"
       }`}
     >

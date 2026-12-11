@@ -4,8 +4,9 @@ import { BookOpen, Box, ChevronDown, Layers, LayoutGrid, MousePointerClick, Smil
 import { LayoutGroup, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, type ReactNode } from "react";
+import { memo, useState, type ReactNode } from "react";
 import { CATEGORIES, type NavEntry } from "@/registry/types";
+import { preloadDemo } from "@/registry/generated/demos";
 import { Badge } from "@/registry/items/badge/badge";
 import { ScrollArea } from "@/registry/items/scroll-area/scroll-area";
 
@@ -26,13 +27,17 @@ const docs = [
   { href: "/components", label: "All components" },
 ];
 
-function Item({ href, label, isNew }: { href: string; label: string; isNew?: boolean }) {
-  const pathname = usePathname();
-  const current = pathname === href;
+// Memoised and told `current` by the parent: on a route change only the two links whose state
+// flips re-render, not all of them (re-rendering every Link made switching pages lag).
+const Item = memo(function Item({ href, label, isNew, current }: { href: string; label: string; isNew?: boolean; current: boolean }) {
+  // Fetch the demo's code while the pointer is still on its way to the click.
+  const warm = () => href.startsWith("/components/") && preloadDemo(href.slice("/components/".length));
   return (
     <li>
       <Link
         href={href}
+        onPointerEnter={warm}
+        onFocus={warm}
         aria-current={current ? "page" : undefined}
         className={`relative flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm transition-colors duration-300 ${
           current ? "font-medium text-white dark:text-[#141a0f]" : "text-muted-foreground hover:bg-muted hover:text-foreground"
@@ -55,7 +60,7 @@ function Item({ href, label, isNew }: { href: string; label: string; isNew?: boo
       </Link>
     </li>
   );
-}
+});
 
 function Section({
   label,
@@ -66,7 +71,8 @@ function Section({
   label: string;
   Icon: typeof Type;
   open: boolean;
-  children: ReactNode;
+  /** A function, so closed sections never even build their links. */
+  children: () => ReactNode;
 }) {
   // Links render only once a section has been opened: closed categories cost no HTML.
   const [seen, setSeen] = useState(open);
@@ -77,7 +83,7 @@ function Section({
         {label}
         <ChevronDown className="ml-auto size-4 text-muted-foreground transition-transform group-open/section:rotate-180" />
       </summary>
-      {(seen || open) && <ul className="mb-3 ml-[1.1rem] mt-1 space-y-0.5 border-l pl-3">{children}</ul>}
+      {(seen || open) && <ul className="mb-3 ml-[1.1rem] mt-1 space-y-0.5 border-l pl-3">{children()}</ul>}
     </details>
   );
 }
@@ -89,18 +95,18 @@ export function SidebarNav({ entries }: { entries: NavEntry[] }) {
   return (
     <nav aria-label="Documentation" className="space-y-1">
       <Section label="Getting Started" Icon={BookOpen} open>
-        {docs.map((d) => (
-          <Item key={d.href} {...d} />
-        ))}
+        {() => docs.map((d) => <Item key={d.href} {...d} current={pathname === d.href} />)}
       </Section>
       {CATEGORIES.map((c) => {
         const items = entries.filter((e) => e.category === c.id);
         if (!items.length) return null;
         return (
           <Section key={c.id} label={c.label} Icon={icons[c.icon]} open={c.id === currentCategory}>
-            {items.map((e) => (
-              <Item key={e.slug} href={`/components/${e.slug}`} label={e.name} isNew={e.isNew} />
-            ))}
+            {() =>
+              items.map((e) => (
+                <Item key={e.slug} href={`/components/${e.slug}`} label={e.name} isNew={e.isNew} current={pathname === `/components/${e.slug}`} />
+              ))
+            }
           </Section>
         );
       })}

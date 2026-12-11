@@ -1,20 +1,31 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ViewTransition, type ReactNode } from "react";
+import type { ReactNode } from "react";
 
 /**
- * Soft swap between routes: the old content fades and blurs out, the new one rises in.
- * Keyed by the path, so React runs a view transition on every navigation (navigations are
- * transitions in the App Router). `section` keys by the first path segment only, for the outer
+ * Soft swap between routes: the new page fades in. Keyed by the path so it remounts (and replays
+ * the fade) on every navigation; `section` keys by the first path segment only, for the outer
  * wrapper, so moving between pages inside /components doesn't remount the sidebar.
+ *
+ * Plain CSS opacity on purpose, not a View Transition: starting one snapshots the page and
+ * recalculates style for the whole document, which made every switch stall on slower machines.
+ * Opacity only (no transform), so fixed children like Glint keep their place while it plays.
  */
-export function PageSwap({ children, by = "page" }: { children: ReactNode; by?: "page" | "section" }) {
+export function PageSwap({
+  children,
+  by = "page",
+  className,
+}: {
+  children: ReactNode;
+  by?: "page" | "section";
+  className?: string;
+}) {
   const pathname = usePathname();
   const key = by === "section" ? pathname.split("/")[1] || "home" : pathname;
   return (
-    <ViewTransition key={key} enter="page-enter" exit="page-exit" default="none">
+    <div key={key} className={`page-fade ${className ?? ""}`}>
       {children}
-    </ViewTransition>
+    </div>
   );
 }
