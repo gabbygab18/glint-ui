@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A terminal window that plays a session when it scrolls into view: commands type out with a blinking caret and their output prints after them. Copy grabs just the commands, Replay starts over.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "glint-app — zsh", description: "Window title." },
     { name: "prompt", type: "string", default: "$", description: "Prompt before each command." },

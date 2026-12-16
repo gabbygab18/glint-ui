@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Push-to-talk for voice notes. Hold the button (or Space) to record and watch the live level, slide left to cancel, let go to send. Uses the microphone when allowed and simulates the meter otherwise.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "mic", type: "boolean", default: true, description: "Use the real microphone (asks permission on first hold)." },
     { name: "minDuration", type: "number", min: 0, max: 2, step: 0.1, default: 0.5, description: "Shorter holds are ignored, in seconds." },

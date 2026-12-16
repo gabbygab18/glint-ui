@@ -5,7 +5,6 @@ export default {
   category: "animations",
   description: "Numbered steps ride around a large arc as you scroll. The panel stays pinned while the arc turns, the step at the front lights up, and its title and text swap in beside it.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "radius", type: "number", min: 160, max: 360, step: 10, default: 240, description: "Radius of the arc in pixels." },
     { name: "spacing", type: "number", min: 14, max: 40, step: 1, default: 26, description: "Degrees between steps." },

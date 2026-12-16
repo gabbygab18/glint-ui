@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "Carousel dots where the current dot stretches into a pill that fills up while its slide plays, then hands over to the next. Hover or focus pauses the fill; click any dot to jump.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "duration", type: "number", min: 1, max: 10, step: 0.5, default: 4, description: "Seconds per slide." },
     { name: "autoplay", type: "boolean", default: true, description: "Move on by itself." },

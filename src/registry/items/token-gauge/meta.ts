@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A context-window meter for AI chats. A ring split by what fills the context (system, tools, files, chat) springs to each new value, turns amber then red as it fills, and a legend picks out each slice on hover.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "limit", type: "number", min: 32000, max: 256000, step: 8000, default: 128000, description: "Context window size in tokens." },
     { name: "warnAt", type: "number", min: 0.5, max: 0.95, step: 0.05, default: 0.8, description: "Fraction where it turns amber." },

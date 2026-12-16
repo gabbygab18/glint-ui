@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A floating \"unsaved changes\" bar. It rises when the form is dirty, shakes with a red flash when someone tries to leave, shows a spinner while saving and draws a tick when it's done.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "message", type: "string", default: "You have unsaved changes", description: "Text on the bar." },
     { name: "position", type: "select", options: ["absolute", "fixed"], default: "absolute", description: "Viewport bottom, or inside a positioned parent." },

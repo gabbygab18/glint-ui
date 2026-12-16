@@ -5,7 +5,6 @@ export default {
   category: "primitives",
   description: "A two-handle range slider on top of a histogram of your data. Bars inside the range light up and the label counts the results it keeps. Click the track to move the nearest handle; full keyboard support.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Price", description: "Label before the values." },
     { name: "bins", type: "number", min: 8, max: 64, step: 1, default: 32, description: "Number of histogram bars." },

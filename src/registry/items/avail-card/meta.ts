@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A \"hire me\" card with a pulsing availability dot, your local time ticking live in your time zone, and an email button that copies the address and flips to a drawn check.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "name", type: "string", default: "Rio Santos", description: "Your name." },
     { name: "role", type: "string", default: "Product designer & front-end dev", description: "Line under the name." },

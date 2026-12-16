@@ -5,7 +5,6 @@ export default {
   category: "primitives",
   description: "Text you click to edit in place. The input takes the text's exact font so nothing jumps; Enter or clicking away saves with a quick highlight and tick, Esc cancels, and invalid input shakes with the reason underneath.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "label", type: "string", default: "Name", description: "Field name for screen readers." },
     { name: "placeholder", type: "string", default: "Empty", description: "Shown when there's no text." },

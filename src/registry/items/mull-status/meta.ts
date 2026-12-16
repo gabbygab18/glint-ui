@@ -5,7 +5,6 @@ export default {
   category: "micro-interactions",
   description: "A \"the AI is working\" indicator: a soft blob keeps morphing beside status words that swap in place, with a highlight sweeping across the text. Screen readers hear one steady label.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "interval", type: "number", min: 0.8, max: 5, step: 0.1, default: 2, description: "Seconds each word stays." },
     { name: "shimmer", type: "boolean", default: true, description: "Sweep a highlight across the text." },

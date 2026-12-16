@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A guided product tour. The page dims and a spotlight glides from one element to the next, with a step card that places itself above or below the target. Next, Back, Skip, arrow keys and Esc all work.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "padding", type: "number", min: 0, max: 24, step: 1, default: 8, description: "Space around the spotlighted element." },
     { name: "position", type: "select", options: ["fixed", "absolute"], default: "absolute", description: "Cover the page, or stay inside a positioned parent." },

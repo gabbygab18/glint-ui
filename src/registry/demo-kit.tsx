@@ -1,7 +1,7 @@
 "use client";
 
 // Shared sample content for demos. Not part of any component's source.
-import type { ReactNode } from "react";
+import { useId, type ReactNode } from "react";
 
 /** Stable remote sample images (CORS-enabled, safe for WebGL textures). */
 export const demoImages = (count: number, w = 600, h = 800) =>
@@ -62,3 +62,66 @@ export const stackCards = ["from-lime-300 to-emerald-500", "from-cyan-300 to-blu
   ),
 );
 
+
+// Filled icons from the Glint icon set, for nav and tab bar demos. Mask ids come from useId so two
+// copies on one page never share a mask.
+const solid = { fill: "currentColor", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+const line = { ...solid, fill: "none" } as const;
+const cut = { fill: "none", stroke: "#000", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+const big = "matrix(1.06 0 0 1.06 -0.72 -0.72)";
+export type NavIconName = "home" | "search" | "heart" | "user" | "bell" | "compass" | "bag" | "chat";
+
+export function NavIcon({ name, className }: { name: NavIconName; className?: string }) {
+  const m = `m${useId().replace(/[^\w-]/g, "")}`;
+  const mask = (hole: ReactNode, body: ReactNode) => (
+    <>
+      <mask id={m} maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+        <rect width="24" height="24" fill="#fff" />
+        {hole}
+      </mask>
+      <g mask={`url(#${m})`}>{body}</g>
+    </>
+  );
+  const body = {
+    home: mask(<path d="M9.5 21v-4.5a2.5 2.5 0 0 1 5 0V21" {...cut} />, <path d="M3.5 10.2 12 3.5l8.5 6.7V19a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2Z" {...solid} />),
+    search: (
+      <g transform={big}>
+        <path d="M4.5 11a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" {...solid} strokeWidth={1.89} />
+        <path d="M16 16l4.5 4.5" {...line} strokeWidth={1.89} />
+      </g>
+    ),
+    heart: (
+      <g transform={big}>
+        <path d="M12 20.5C7 17.5 3.5 14.2 3.5 9.8A4.3 4.3 0 0 1 7.8 5.5c1.7 0 3.2.9 4.2 2.4 1-1.5 2.5-2.4 4.2-2.4a4.3 4.3 0 0 1 4.3 4.3c0 4.4-3.5 7.7-8.5 10.7Z" {...solid} strokeWidth={1.89} />
+      </g>
+    ),
+    user: (
+      <g transform={big}>
+        <path d="M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM4.5 20.5c0-3.6 3.4-6 7.5-6s7.5 2.4 7.5 6Z" {...solid} strokeWidth={1.89} />
+      </g>
+    ),
+    bell: (
+      <>
+        <path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15Z" {...solid} />
+        <path d="M10 21h4M12 3v2" {...line} />
+      </>
+    ),
+    compass: mask(<path d="M15.5 8.5l-2 5-5 2 2-5Z" {...cut} />, <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" {...solid} />),
+    bag: mask(
+      <path d="M9.5 12a2.5 2.5 0 0 0 5 0" {...cut} />,
+      <>
+        <path d="M5 8h14l-1 11.2a2 2 0 0 1-2 1.8H8a2 2 0 0 1-2-1.8Z" {...solid} />
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8" {...line} />
+      </>,
+    ),
+    chat: mask(
+      <path d="M8.65 10.5a.35 .35 0 1 0 .7 0a.35 .35 0 1 0 -.7 0ZM12.15 10.5a.35 .35 0 1 0 .7 0a.35 .35 0 1 0 -.7 0ZM15.65 10.5a.35 .35 0 1 0 .7 0a.35 .35 0 1 0 -.7 0Z" fill="#000" stroke="#000" strokeWidth={1.89} />,
+      <path d="M20 14.5a2.5 2.5 0 0 1-2.5 2.5H9.5L5 20.5v-14A2.5 2.5 0 0 1 7.5 4h10A2.5 2.5 0 0 1 20 6.5Z" {...solid} />,
+    ),
+  }[name];
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden className={className ?? "size-5"}>
+      {body}
+    </svg>
+  );
+}

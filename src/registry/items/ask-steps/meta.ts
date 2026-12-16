@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A short question flow, one question at a time. Pick one or several options, write your own under \"Other\", or skip; questions slide in the direction you move and the bar fills. Number keys pick options.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "skippable", type: "boolean", default: true, description: "Show a Skip button." },
     { name: "questions", type: "node", description: "Array of { id, title, options, multi?, other? }." },

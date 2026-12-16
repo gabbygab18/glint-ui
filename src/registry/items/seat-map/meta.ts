@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "A cinema seat picker. Tap seats and they pop into your picks, sold seats are crossed out, the rows nearest the screen cost more, and a running total lists your seats as removable chips. Picking past the limit shakes. Arrow keys walk the room.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "rows", type: "number", min: 4, max: 12, step: 1, default: 8, description: "Number of rows." },
     { name: "seatsPerRow", type: "number", min: 6, max: 14, step: 1, default: 10, description: "Seats in each row." },

@@ -5,7 +5,6 @@ export default {
   category: "widgets",
   description: "A focus timer. The ring drains as the minutes run, focus and break hand over with a soft chime, and a dot fills for each finished session. Start, pause, skip and reset; it keeps time even in a background tab.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "focus", type: "number", min: 1, max: 60, step: 1, default: 25, description: "Focus length in minutes." },
     { name: "rest", type: "number", min: 1, max: 30, step: 1, default: 5, description: "Break length in minutes." },

@@ -5,7 +5,6 @@ export default {
   category: "components",
   description: "An order card with a little till. Press Print and the receipt feeds out of the slot one line at a time: items, tax, total and a barcode, with a torn paper edge. Tear it off and it drops away.",
   dependencies: ["motion"],
-  isNew: true,
   props: [
     { name: "title", type: "string", default: "Glint Café", description: "Shop name at the top." },
     { name: "order", type: "string", default: "Order #0427", description: "Order label under the title." },
